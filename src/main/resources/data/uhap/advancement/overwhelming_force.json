@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:master_of_war",
+  "display": {
+    "icon": {
+      "id": "minecraft:mace"
+    },
+    "title": "Overwhelming Force",
+    "description": "Obtain a Mace.",
+    "frame": "challenge",
+    "x": 44,
+    "y": 0
+  },
+  "criteria": {
+    "mace": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:mace"
+          }
+        ]
+      }
+    }
+  }
+}

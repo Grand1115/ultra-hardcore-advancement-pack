@@ -1,0 +1,31 @@
+{
+  "parent": "uhap:ancient_prospector",
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_pickaxe"
+    },
+    "title": "Master Miner",
+    "description": "Craft the ultimate tool of a true miner.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 20,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/master_miner"
+  },
+  "criteria": {
+    "has_netherite_pickaxe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:netherite_pickaxe"
+          }
+        ]
+      }
+    }
+  }
+}

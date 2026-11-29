@@ -1,0 +1,30 @@
+{
+  "parent": "uhap:village_life",
+  "display": {
+    "icon": {
+      "id": "minecraft:emerald"
+    },
+    "title": "Village Visitor",
+    "description": "Obtain an Emerald from a village.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 0,
+    "y": 0
+  },
+  "criteria": {
+    "emerald": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:emerald"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

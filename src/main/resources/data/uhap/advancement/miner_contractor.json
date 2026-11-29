@@ -1,0 +1,21 @@
+{
+  "parent": "uhap:contract_rookie",
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_pickaxe"
+    },
+    "title": "Miner Contractor",
+    "description": "Complete a mining contract.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 4,
+    "y": 2
+  },
+  "criteria": {
+    "miner_contractor": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

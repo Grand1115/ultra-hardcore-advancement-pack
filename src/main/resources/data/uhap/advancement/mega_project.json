@@ -1,0 +1,23 @@
+{
+  "parent": "uhap:building_legend",
+  "display": {
+    "icon": {
+      "id": "minecraft:beacon"
+    },
+    "title": "Mega Project",
+    "description": "Place 50,000 building blocks.",
+    "frame": "challenge"
+  },
+  "criteria": {
+    "has_beacon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:beacon"
+          }
+        ]
+      }
+    }
+  }
+}

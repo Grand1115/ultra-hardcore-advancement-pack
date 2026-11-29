@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:spyglass"
+    },
+    "title": "Endless Horizon",
+    "description": "Obtain a Recovery Compass.",
+    "frame": "challenge"
+  },
+  "parent": "uhap:master_traveller",
+  "criteria": {
+    "recovery_compass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:recovery_compass"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "parent": "uhap:builder_9",
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_star"
+    },
+    "title": "Master Builder",
+    "description": "Complete the Builder advancement path.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 10,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/master_builder"
+  },
+  "criteria": {
+    "has_nether_star": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:nether_star"
+          }
+        ]
+      }
+    }
+  }
+}

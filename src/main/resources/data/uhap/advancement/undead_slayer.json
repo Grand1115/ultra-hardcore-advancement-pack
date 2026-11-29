@@ -1,0 +1,54 @@
+{
+  "parent": "uhap:monster_hunter",
+
+  "display": {
+    "icon": {
+      "id": "minecraft:skeleton_skull"
+    },
+    "title": "Undead Slayer",
+    "description": "Kill a Zombie and a Skeleton.",
+    "frame": "goal",
+    "x": 2,
+    "y": 3
+  },
+
+  "rewards": {
+    "function": "uhap:rewards/undead_slayer"
+  },
+
+  "criteria": {
+    "kill_zombie": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": [
+              "minecraft:zombie"
+            ]
+          }
+        }
+      }
+    },
+    "kill_skeleton": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": [
+              "minecraft:skeleton"
+            ]
+          }
+        }
+      }
+    }
+  },
+
+  "requirements": [
+    ["kill_zombie"],
+    ["kill_skeleton"]
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "parent": "uhap:the_survivor_awakens",
+  "display": {
+    "icon": {
+      "id": "minecraft:globe_banner_pattern"
+    },
+    "title": "World Master",
+    "description": "Master every aspect of survival.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 18,
+    "y": -8
+  },
+  "criteria": {
+    "progression": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

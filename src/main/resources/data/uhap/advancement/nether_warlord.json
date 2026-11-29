@@ -1,0 +1,82 @@
+{
+  "parent": "uhap:master_of_the_nether",
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_upgrade_smithing_template"
+    },
+    "title": "Nether Warlord",
+    "description": "Defeat every major Nether enemy.",
+    "frame": "challenge",
+    "x": 32,
+    "y": -6
+  },
+  "criteria": {
+    "blaze": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:blaze"]
+          }
+        }
+      }
+    },
+    "ghast": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:ghast"]
+          }
+        }
+      }
+    },
+    "magma_cube": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:magma_cube"]
+          }
+        }
+      }
+    },
+    "piglin_brute": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:piglin_brute"]
+          }
+        }
+      }
+    },
+    "wither_skeleton": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:wither_skeleton"]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    ["blaze"],
+    ["ghast"],
+    ["magma_cube"],
+    ["piglin_brute"],
+    ["wither_skeleton"]
+  ]
+}

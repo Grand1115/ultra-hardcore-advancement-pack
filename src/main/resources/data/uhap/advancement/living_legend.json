@@ -1,0 +1,18 @@
+{
+  "parent": "uhap:one_with_the_world",
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_star"
+    },
+    "title": "The Living Legend",
+    "description": "Your accomplishments are spoken of across the world.",
+    "frame": "challenge",
+    "x": 11,
+    "y": 0
+  },
+  "criteria": {
+    "progression": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

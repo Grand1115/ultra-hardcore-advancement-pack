@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:into_the_nether",
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_bricks"
+    },
+    "title": "Nether Pioneer",
+    "description": "Bring back resources from the Nether.",
+    "frame": "task",
+    "x": 8,
+    "y": 2
+  },
+  "criteria": {
+    "nether_bricks": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:nether_bricks"
+          }
+        ]
+      }
+    }
+  }
+}

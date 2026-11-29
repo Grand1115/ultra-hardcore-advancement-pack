@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:mountain_climber",
+  "display": {
+    "icon": {
+      "id": "minecraft:powder_snow_bucket"
+    },
+    "title": "Frost Walker",
+    "description": "Collect powder snow.",
+    "frame": "task",
+    "x": 10,
+    "y": -2
+  },
+  "criteria": {
+    "snow": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:powder_snow_bucket"
+          }
+        ]
+      }
+    }
+  }
+}

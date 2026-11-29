@@ -1,0 +1,30 @@
+{
+  "parent": "uhap:market_day",
+  "display": {
+    "icon": {
+      "id": "minecraft:emerald"
+    },
+    "title": "Market Trader",
+    "description": "Accumulate 16 Emeralds.",
+    "frame": "task",
+    "x": 2,
+    "y": 2
+  },
+  "criteria": {
+    "emeralds": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:emerald"
+            ],
+            "count": {
+              "min": 16
+            }
+          }
+        ]
+      }
+    }
+  }
+}

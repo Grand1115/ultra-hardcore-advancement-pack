@@ -1,0 +1,16 @@
+{
+  "parent": "uhap:village_visitor",
+  "display": {
+    "icon": {
+      "id": "minecraft:emerald"
+    },
+    "title": "Market Day",
+    "description": "Complete your first villager trade.",
+    "frame": "task"
+  },
+  "criteria": {
+    "trade": {
+      "trigger": "minecraft:villager_trade"
+    }
+  }
+}

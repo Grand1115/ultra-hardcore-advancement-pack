@@ -1,0 +1,82 @@
+{
+  "parent": "uhap:hunter_of_the_end",
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_sword"
+    },
+    "title": "Apex Predator",
+    "description": "Defeat the most dangerous creatures in Minecraft.",
+    "frame": "challenge",
+    "x": 42,
+    "y": 0
+  },
+  "criteria": {
+    "warden": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:warden"]
+          }
+        }
+      }
+    },
+    "ender_dragon": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:ender_dragon"]
+          }
+        }
+      }
+    },
+    "wither": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:wither"]
+          }
+        }
+      }
+    },
+    "elder_guardian": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:elder_guardian"]
+          }
+        }
+      }
+    },
+    "piglin_brute": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:piglin_brute"]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    ["warden"],
+    ["ender_dragon"],
+    ["wither"],
+    ["elder_guardian"],
+    ["piglin_brute"]
+  ]
+}

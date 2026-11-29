@@ -1,0 +1,92 @@
+{
+  "parent": "uhap:hunter_of_monsters",
+  "display": {
+    "icon": {
+      "id": "minecraft:spawner"
+    },
+    "title": "Monster Menagerie",
+    "description": "Defeat 5 different hostile mobs.",
+    "frame": "challenge",
+    "x": 10,
+    "y": 5
+  },
+  "criteria": {
+    "zombie": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": [
+              "minecraft:zombie"
+            ]
+          }
+        }
+      }
+    },
+    "skeleton": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": [
+              "minecraft:skeleton"
+            ]
+          }
+        }
+      }
+    },
+    "spider": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": [
+              "minecraft:spider"
+            ]
+          }
+        }
+      }
+    },
+    "creeper": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": [
+              "minecraft:creeper"
+            ]
+          }
+        }
+      }
+    },
+    "enderman": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": [
+              "minecraft:enderman"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    ["zombie"],
+    ["skeleton"],
+    ["spider"],
+    ["creeper"],
+    ["enderman"]
+  ]
+}

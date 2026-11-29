@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:builder_2",
+  "display": {
+    "icon": {
+      "id": "minecraft:crafting_table"
+    },
+    "title": "Builder's Workshop",
+    "description": "Craft a crafting table.",
+    "frame": "task",
+    "x": 6,
+    "y": -3
+  },
+  "criteria": {
+    "table": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:crafting_table"
+          }
+        ]
+      }
+    }
+  }
+}

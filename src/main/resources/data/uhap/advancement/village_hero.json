@@ -1,0 +1,21 @@
+{
+  "parent": "uhap:respected_citizen",
+  "display": {
+    "icon": {
+      "id": "minecraft:bell"
+    },
+    "title": "Village Hero",
+    "description": "Become a celebrated figure among villagers.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 14,
+    "y": 0
+  },
+  "criteria": {
+    "village_hero": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

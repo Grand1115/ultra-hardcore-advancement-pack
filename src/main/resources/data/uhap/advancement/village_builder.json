@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:agricultural_empire",
+  "display": {
+    "icon": {
+      "id": "minecraft:oak_planks"
+    },
+    "title": "Village Builder",
+    "description": "Help villages grow.",
+    "frame": "task",
+    "x": 20,
+    "y": 2
+  },
+  "criteria": {
+    "planks": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:oak_planks"
+          }
+        ]
+      }
+    }
+  }
+}

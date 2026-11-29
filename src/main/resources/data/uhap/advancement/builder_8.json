@@ -1,0 +1,31 @@
+{
+  "parent": "uhap:builder_7",
+  "display": {
+    "icon": {
+      "id": "minecraft:deepslate_bricks"
+    },
+    "title": "Builder VIII",
+    "description": "Obtain Deepslate Bricks.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 8,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/builder_8"
+  },
+  "criteria": {
+    "has_deepslate_bricks": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:deepslate_bricks"
+          }
+        ]
+      }
+    }
+  }
+}

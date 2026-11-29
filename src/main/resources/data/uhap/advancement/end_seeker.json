@@ -1,0 +1,30 @@
+{
+  "parent": "uhap:into_the_nether",
+
+  "display": {
+    "icon": {
+      "id": "minecraft:end_stone"
+    },
+    "title": "End Seeker",
+    "description": "Enter The End.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": -2,
+    "y": 2
+  },
+
+  "rewards": {
+    "function": "uhap:rewards/end_seeker"
+  },
+
+  "criteria": {
+    "enter_end": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "minecraft:the_end"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "uhap:structure_explorer_2",
+  "display": {
+    "icon": {
+      "id": "minecraft:tripwire_hook"
+    },
+    "title": "Structure Explorer III",
+    "description": "Acquire a Tripwire Hook.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 3,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/structure_explorer_3"
+  },
+  "criteria": {
+    "tripwire_hook": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:tripwire_hook"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:ancient_prospector",
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_scrap"
+    },
+    "title": "Master Excavator",
+    "description": "Nothing remains hidden from you.",
+    "frame": "challenge",
+    "x": 22,
+    "y": -2
+  },
+  "criteria": {
+    "scrap": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:netherite_scrap"
+          }
+        ]
+      }
+    }
+  }
+}

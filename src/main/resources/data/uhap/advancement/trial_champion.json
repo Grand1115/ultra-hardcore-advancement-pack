@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:master_structure_explorer",
+  "display": {
+    "icon": {
+      "id": "minecraft:trial_key"
+    },
+    "title": "Trial Champion",
+    "description": "Conquer a Trial Chamber.",
+    "frame": "challenge",
+    "x": 20,
+    "y": 2
+  },
+  "criteria": {
+    "key": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:trial_key"
+          }
+        ]
+      }
+    }
+  }
+}

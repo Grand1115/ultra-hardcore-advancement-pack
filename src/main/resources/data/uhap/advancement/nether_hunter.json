@@ -1,0 +1,29 @@
+{
+  "parent": "uhap:undead_slayer",
+  "display": {
+    "icon": {
+      "id": "minecraft:blaze_rod"
+    },
+    "title": "Nether Hunter",
+    "description": "Kill a Blaze.",
+    "frame": "task",
+    "x": 10,
+    "y": -2
+  },
+  "criteria": {
+    "blaze": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": [
+              "minecraft:blaze"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

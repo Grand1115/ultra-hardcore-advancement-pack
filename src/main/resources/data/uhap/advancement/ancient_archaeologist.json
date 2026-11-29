@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:ancient_explorer",
+  "display": {
+    "icon": {
+      "id": "minecraft:brush"
+    },
+    "title": "Ancient Archaeologist",
+    "description": "Unearth the past.",
+    "frame": "challenge",
+    "x": 18,
+    "y": -2
+  },
+  "criteria": {
+    "brush": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:brush"
+          }
+        ]
+      }
+    }
+  }
+}

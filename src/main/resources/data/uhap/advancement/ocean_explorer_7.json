@@ -1,0 +1,31 @@
+{
+  "parent": "uhap:ocean_explorer_6",
+  "display": {
+    "icon": {
+      "id": "minecraft:heart_of_the_sea"
+    },
+    "title": "Ocean Explorer VII",
+    "description": "Obtain a Heart of the Sea.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 7,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/ocean_explorer_7"
+  },
+  "criteria": {
+    "has_heart_of_the_sea": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:heart_of_the_sea"
+          }
+        ]
+      }
+    }
+  }
+}

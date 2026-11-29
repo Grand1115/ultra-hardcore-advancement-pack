@@ -1,0 +1,33 @@
+{
+  "parent": "uhap:village_scholar",
+  "display": {
+    "icon": {
+      "id": "minecraft:gold_block"
+    },
+    "title": "Village Tycoon",
+    "description": "Obtain 64 Emeralds.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 6,
+    "y": 0
+  },
+  "criteria": {
+    "emeralds": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:emerald"
+            ],
+            "count": {
+              "min": 64
+            }
+          }
+        ]
+      }
+    }
+  }
+}

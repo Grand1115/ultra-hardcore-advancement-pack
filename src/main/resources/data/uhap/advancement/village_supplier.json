@@ -1,0 +1,33 @@
+{
+  "parent": "uhap:agricultural_empire",
+  "display": {
+    "icon": {
+      "id": "minecraft:emerald_block"
+    },
+    "title": "Village Supplier",
+    "description": "Obtain 128 Emeralds.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 10,
+    "y": 0
+  },
+  "criteria": {
+    "emeralds": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:emerald"
+            ],
+            "count": {
+              "min": 128
+            }
+          }
+        ]
+      }
+    }
+  }
+}

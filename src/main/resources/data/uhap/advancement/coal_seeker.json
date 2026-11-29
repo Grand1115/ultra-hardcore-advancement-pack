@@ -1,0 +1,28 @@
+{
+  "parent": "uhap:mining",
+  "display": {
+    "icon": {
+      "id": "minecraft:coal"
+    },
+    "title": "Coal Seeker",
+    "description": "Discover the fuel that powers every miner's journey.",
+    "frame": "task",
+    "x": 2,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/coal_seeker"
+  },
+  "criteria": {
+    "coal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:coal"
+          }
+        ]
+      }
+    }
+  }
+}

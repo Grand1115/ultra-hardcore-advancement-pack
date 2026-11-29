@@ -1,0 +1,30 @@
+{
+  "parent": "uhap:exploration",
+
+  "display": {
+    "icon": {
+      "id": "minecraft:netherrack"
+    },
+    "title": "Into The Nether",
+    "description": "Enter the Nether.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": -2,
+    "y": 1
+  },
+
+  "rewards": {
+    "function": "uhap:rewards/into_the_nether"
+  },
+
+  "criteria": {
+    "enter_nether": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "minecraft:the_nether"
+      }
+    }
+  }
+}

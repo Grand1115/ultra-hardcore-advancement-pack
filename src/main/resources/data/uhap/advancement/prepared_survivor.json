@@ -1,0 +1,30 @@
+{
+  "parent": "uhap:survivalist",
+  "display": {
+    "icon": {
+      "id": "minecraft:cooked_beef"
+    },
+    "title": "Prepared Survivor",
+    "description": "Carry a stack of cooked food.",
+    "frame": "task",
+    "x": 4,
+    "y": 2
+  },
+  "criteria": {
+    "food": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:cooked_beef"
+            ],
+            "count": {
+              "min": 64
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "parent": "uhap:monster_hunter",
+  "display": {
+    "icon": {
+      "id": "minecraft:crossbow"
+    },
+    "title": "Hunter of Monsters",
+    "description": "Kill a Zombie, Skeleton, Spider and Creeper.",
+    "frame": "challenge",
+    "x": 6,
+    "y": 3
+  },
+  "criteria": {
+    "zombie": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:zombie"]
+          }
+        }
+      }
+    },
+    "skeleton": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:skeleton"]
+          }
+        }
+      }
+    },
+    "spider": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:spider"]
+          }
+        }
+      }
+    },
+    "creeper": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:creeper"]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    ["zombie"],
+    ["skeleton"],
+    ["spider"],
+    ["creeper"]
+  ]
+}

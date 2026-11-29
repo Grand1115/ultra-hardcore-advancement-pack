@@ -1,0 +1,28 @@
+{
+  "parent": "uhap:survival_master",
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_chestplate"
+    },
+    "title": "Master Farmer",
+    "description": "Become a master of farming and food production.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 16,
+    "y": 0
+  },
+  "criteria": {
+    "has_netherite_chestplate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:netherite_chestplate"
+          }
+        ]
+      }
+    }
+  }
+}

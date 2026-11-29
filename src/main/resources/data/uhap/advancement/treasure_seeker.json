@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:world_traveller",
+  "display": {
+    "icon": {
+      "id": "minecraft:heart_of_the_sea"
+    },
+    "title": "Treasure Seeker",
+    "description": "Find buried treasure.",
+    "frame": "task",
+    "x": 10,
+    "y": 2
+  },
+  "criteria": {
+    "heart_of_the_sea": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:heart_of_the_sea"
+          }
+        ]
+      }
+    }
+  }
+}

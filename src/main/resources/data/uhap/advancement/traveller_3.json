@@ -1,0 +1,30 @@
+{
+  "parent": "uhap:traveller_2",
+  "display": {
+    "icon": {
+      "id": "minecraft:filled_map"
+    },
+    "title": "World Traveller III",
+    "description": "Obtain a Filled Map.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 3,
+    "y": 0
+  },
+  "criteria": {
+    "filled_map": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:filled_map"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

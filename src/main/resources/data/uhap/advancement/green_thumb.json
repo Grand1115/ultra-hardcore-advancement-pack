@@ -1,0 +1,34 @@
+{
+  "parent": "uhap:farming",
+
+  "display": {
+    "icon": {
+      "id": "minecraft:wheat"
+    },
+    "title": "Green Thumb",
+    "description": "Harvest wheat.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 1,
+    "y": 0
+  },
+
+  "rewards": {
+    "function": "uhap:rewards/green_thumb"
+  },
+
+  "criteria": {
+    "harvest_wheat": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:wheat"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "parent": "uhap:doomslayer",
+  "display": {
+    "icon": {
+      "id": "minecraft:ominous_bottle"
+    },
+    "title": "Battlefield Legend",
+    "description": "Claim the spoils of countless battles.",
+    "frame": "challenge",
+    "x": 52,
+    "y": 2
+  },
+  "criteria": {
+    "ominous_bottle": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:ominous_bottle"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

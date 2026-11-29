@@ -1,0 +1,31 @@
+{
+  "parent": "uhap:builder_3",
+  "display": {
+    "icon": {
+      "id": "minecraft:chiseled_stone_bricks"
+    },
+    "title": "Builder IV",
+    "description": "Obtain Chiseled Stone Bricks.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 4,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/builder_4"
+  },
+  "criteria": {
+    "has_chiseled_stone_bricks": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:chiseled_stone_bricks"
+          }
+        ]
+      }
+    }
+  }
+}

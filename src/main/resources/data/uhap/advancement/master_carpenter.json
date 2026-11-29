@@ -1,0 +1,28 @@
+{
+  "parent": "uhap:builder_3",
+  "display": {
+    "icon": {
+      "id": "minecraft:oak_planks"
+    },
+    "title": "Master Carpenter",
+    "description": "Craft a stack of planks.",
+    "frame": "task",
+    "x": 8,
+    "y": -2
+  },
+  "criteria": {
+    "planks": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:oak_planks",
+            "count": {
+              "min": 64
+            }
+          }
+        ]
+      }
+    }
+  }
+}

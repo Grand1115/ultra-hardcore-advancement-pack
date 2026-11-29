@@ -1,0 +1,27 @@
+{
+  "parent": "uhap:treasure_seeker",
+  "display": {
+    "icon": {
+      "id": "minecraft:nautilus_shell"
+    },
+    "title": "Lost and Found",
+    "description": "Recover a Nautilus Shell.",
+    "frame": "task",
+    "x": 12,
+    "y": 2
+  },
+  "criteria": {
+    "nautilus_shell": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:nautilus_shell"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

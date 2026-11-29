@@ -1,0 +1,26 @@
+
+{
+  "parent": "uhap:village_supplier",
+  "display": {
+    "icon": {
+      "id": "minecraft:gold_block"
+    },
+    "title": "Economic Powerhouse",
+    "description": "Become a major supplier.",
+    "frame": "challenge",
+    "x": 24,
+    "y": 0
+  },
+  "criteria": {
+    "gold_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:gold_block"
+          }
+        ]
+      }
+    }
+  }
+}

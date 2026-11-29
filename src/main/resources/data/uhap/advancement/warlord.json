@@ -1,0 +1,34 @@
+{
+  "parent": "uhap:unbreakable_warrior",
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_helmet"
+    },
+    "title": "Warlord",
+    "description": "Wear a full set of Netherite Armor.",
+    "frame": "challenge",
+    "x": 36,
+    "y": 2
+  },
+  "criteria": {
+    "armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:netherite_helmet"
+          },
+          {
+            "items": "minecraft:netherite_chestplate"
+          },
+          {
+            "items": "minecraft:netherite_leggings"
+          },
+          {
+            "items": "minecraft:netherite_boots"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "parent": "uhap:guardian_slayer",
+  "display": {
+    "icon": {
+      "id": "minecraft:wet_sponge"
+    },
+    "title": "Elder Guardian",
+    "description": "Defeat an Elder Guardian.",
+    "frame": "challenge",
+    "x": 18,
+    "y": 2
+  },
+  "criteria": {
+    "elder": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": [
+              "minecraft:elder_guardian"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

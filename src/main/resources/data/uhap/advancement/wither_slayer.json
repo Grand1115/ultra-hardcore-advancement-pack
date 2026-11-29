@@ -1,0 +1,29 @@
+{
+  "parent": "uhap:guardian_slayer",
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_star"
+    },
+    "title": "Wither Slayer",
+    "description": "Defeat the Wither.",
+    "frame": "challenge",
+    "x": 24,
+    "y": 2
+  },
+  "criteria": {
+    "wither": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": [
+              "minecraft:wither"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

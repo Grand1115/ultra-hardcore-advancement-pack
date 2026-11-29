@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:pumpkin_patch",
+  "display": {
+    "icon": {
+      "id": "minecraft:melon"
+    },
+    "title": "Melon Farmer",
+    "description": "Harvest a melon.",
+    "frame": "task",
+    "x": 10,
+    "y": 1
+  },
+  "criteria": {
+    "melon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:melon"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:builder_5",
+  "display": {
+    "icon": {
+      "id": "minecraft:red_bed"
+    },
+    "title": "Interior Designer",
+    "description": "Craft a red bed.",
+    "frame": "task",
+    "x": 14,
+    "y": 3
+  },
+  "criteria": {
+    "bed": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:red_bed"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "parent": "uhap:conqueror_of_the_end",
+  "display": {
+    "icon": {
+      "id": "minecraft:ender_eye"
+    },
+    "title": "Hunter of the End",
+    "description": "Defeat every hostile creature found in the End.",
+    "frame": "challenge",
+    "x": 38,
+    "y": 0
+  },
+  "criteria": {
+    "enderman": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:enderman"]
+          }
+        }
+      }
+    },
+    "ender_dragon": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:ender_dragon"]
+          }
+        }
+      }
+    },
+    "shulker": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:shulker"]
+          }
+        }
+      }
+    },
+    "endermite": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:endermite"]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    ["enderman"],
+    ["ender_dragon"],
+    ["shulker"],
+    ["endermite"]
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "parent": "uhap:monster_hunter",
+  "display": {
+    "icon": {
+      "id": "minecraft:skeleton_skull"
+    },
+    "title": "Skeleton Slayer",
+    "description": "Kill a Skeleton.",
+    "frame": "task",
+    "x": 4,
+    "y": -2
+  },
+  "criteria": {
+    "skeleton": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": [
+              "minecraft:skeleton"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

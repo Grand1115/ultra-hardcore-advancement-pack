@@ -1,0 +1,27 @@
+{
+  "parent": "uhap:structure_explorer_3",
+  "display": {
+    "icon": {
+      "id": "minecraft:bamboo"
+    },
+    "title": "Jungle Expedition",
+    "description": "Obtain Bamboo.",
+    "frame": "task",
+    "x": 8,
+    "y": 2
+  },
+  "criteria": {
+    "bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:cocoa_beans"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

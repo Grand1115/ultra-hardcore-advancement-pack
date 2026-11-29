@@ -1,0 +1,18 @@
+{
+  "parent": "uhap:ultimate_survivor",
+  "display": {
+    "icon": {
+      "id": "minecraft:dragon_egg"
+    },
+    "title": "True Ultimate Survivor",
+    "description": "There is nothing left to prove.",
+    "frame": "challenge",
+    "x": 17,
+    "y": 0
+  },
+  "criteria": {
+    "progression": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

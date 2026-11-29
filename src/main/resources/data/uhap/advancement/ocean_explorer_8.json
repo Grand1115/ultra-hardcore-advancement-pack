@@ -1,0 +1,30 @@
+{
+  "parent": "uhap:ocean_explorer_7",
+  "display": {
+    "icon": {
+      "id": "minecraft:wet_sponge"
+    },
+    "title": "Ocean Explorer VIII",
+    "description": "Obtain a Wet Sponge.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 8,
+    "y": 0
+  },
+  "criteria": {
+    "wet_sponge": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:wet_sponge"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:gold_rush",
+  "display": {
+    "icon": {
+      "id": "minecraft:raw_gold_block"
+    },
+    "title": "Ore Hoarder",
+    "description": "Store your wealth in raw ore blocks.",
+    "frame": "goal",
+    "x": 12,
+    "y": 3
+  },
+  "criteria": {
+    "gold": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:raw_gold_block"
+          }
+        ]
+      }
+    }
+  }
+}

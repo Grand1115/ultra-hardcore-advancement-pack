@@ -1,0 +1,18 @@
+{
+  "parent": "uhap:world_master",
+  "display": {
+    "icon": {
+      "id": "minecraft:enchanted_golden_apple"
+    },
+    "title": "One With The World",
+    "description": "Become one with the world.",
+    "frame": "challenge",
+    "x": 22,
+    "y": -2
+  },
+  "criteria": {
+    "progression": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

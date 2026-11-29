@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:diamond_survivor",
+  "display": {
+    "icon": {
+      "id": "minecraft:netherrack"
+    },
+    "title": "Nether Survivor",
+    "description": "Enter the Nether and survive.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 12,
+    "y": 0
+  },
+  "criteria": {
+    "enter_nether": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "minecraft:the_nether"
+      }
+    }
+  }
+}
+

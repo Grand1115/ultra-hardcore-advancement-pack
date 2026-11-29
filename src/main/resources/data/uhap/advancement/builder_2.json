@@ -1,0 +1,34 @@
+{
+  "parent": "uhap:builder_1",
+
+  "display": {
+    "icon": {
+      "id": "minecraft:bricks"
+    },
+    "title": "Builder II",
+    "description": "Obtain Bricks.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 2,
+    "y": 0
+  },
+
+  "rewards": {
+    "function": "uhap:rewards/builder_2"
+  },
+
+  "criteria": {
+    "has_bricks": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:bricks"
+          }
+        ]
+      }
+    }
+  }
+}

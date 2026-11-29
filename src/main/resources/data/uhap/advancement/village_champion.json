@@ -1,0 +1,28 @@
+{
+  "parent": "uhap:village_legend",
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_star"
+    },
+    "title": "Village Champion",
+    "description": "Accumulate 512 Emeralds.",
+    "frame": "challenge"
+  },
+  "criteria": {
+    "emeralds": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:emerald"
+            ],
+            "count": {
+              "min": 512
+            }
+          }
+        ]
+      }
+    }
+  }
+}

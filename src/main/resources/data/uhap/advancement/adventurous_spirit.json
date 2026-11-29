@@ -1,0 +1,27 @@
+{
+  "parent": "uhap:traveller_6",
+  "display": {
+    "icon": {
+      "id": "minecraft:recovery_compass"
+    },
+    "title": "Adventurous Spirit",
+    "description": "Obtain a Recovery Compass.",
+    "frame": "task",
+    "x": 14,
+    "y": 2
+  },
+  "criteria": {
+    "recovery_compass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:recovery_compass"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

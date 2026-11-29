@@ -1,0 +1,28 @@
+{
+  "parent": "uhap:redstone_engineer",
+  "display": {
+    "icon": {
+      "id": "minecraft:lapis_lazuli"
+    },
+    "title": "Lapis Lazuli",
+    "description": "A brilliant blue mineral prized by enchanters and scholars.",
+    "frame": "task",
+    "x": 12,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/lapis_lazuli"
+  },
+  "criteria": {
+    "lapis": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:lapis_lazuli"
+          }
+        ]
+      }
+    }
+  }
+}

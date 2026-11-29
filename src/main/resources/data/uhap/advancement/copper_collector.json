@@ -1,0 +1,28 @@
+{
+  "parent": "uhap:coal_seeker",
+  "display": {
+    "icon": {
+      "id": "minecraft:raw_copper"
+    },
+    "title": "Copper Collector",
+    "description": "A versatile metal with many uses awaits discovery.",
+    "frame": "task",
+    "x": 6,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/copper_collector"
+  },
+  "criteria": {
+    "copper": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:raw_copper"
+          }
+        ]
+      }
+    }
+  }
+}

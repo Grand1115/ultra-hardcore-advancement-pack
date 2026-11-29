@@ -1,0 +1,27 @@
+{
+  "parent": "uhap:battle_hardened",
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_sword"
+    },
+    "title": "Weapon Master",
+    "description": "Obtain a Netherite Sword.",
+    "frame": "goal",
+    "x": 26,
+    "y": -2
+  },
+  "criteria": {
+    "sword": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:netherite_sword"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

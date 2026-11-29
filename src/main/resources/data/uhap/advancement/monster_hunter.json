@@ -1,0 +1,29 @@
+{
+  "parent": "uhap:first_blood",
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_sword"
+    },
+    "title": "Monster Hunter",
+    "description": "Kill a Zombie.",
+    "frame": "goal",
+    "x": 4,
+    "y": 0
+  },
+  "criteria": {
+    "kill_zombie": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": [
+              "minecraft:zombie"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

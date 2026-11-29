@@ -1,0 +1,74 @@
+{
+  "parent": "uhap:animal_breeder",
+
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_hoe"
+    },
+    "title": "Harvest Master",
+    "description": "Collect wheat, carrots, potatoes and beetroot.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 4,
+    "y": 0
+  },
+
+  "rewards": {
+    "function": "uhap:rewards/harvest_master"
+  },
+
+  "criteria": {
+    "wheat": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:wheat"
+          }
+        ]
+      }
+    },
+
+    "carrot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:carrot"
+          }
+        ]
+      }
+    },
+
+    "potato": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:potato"
+          }
+        ]
+      }
+    },
+
+    "beetroot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:beetroot"
+          }
+        ]
+      }
+    }
+  },
+
+  "requirements": [
+    ["wheat"],
+    ["carrot"],
+    ["potato"],
+    ["beetroot"]
+  ]
+}

@@ -1,0 +1,1 @@
+tellraw @s {"text":"You have mastered the Trader path!","color":"gold"}

@@ -1,0 +1,18 @@
+{
+  "parent": "uhap:survival",
+  "display": {
+    "icon": {
+      "id": "minecraft:hay_block"
+    },
+    "title": "Farming",
+    "description": "Master agriculture.",
+    "frame": "task",
+    "x": 4,
+    "y": 4
+  },
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

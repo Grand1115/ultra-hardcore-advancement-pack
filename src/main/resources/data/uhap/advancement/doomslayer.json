@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:slayer_of_legends",
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_sword"
+    },
+    "title": "Doom Slayer",
+    "description": "Wield the ultimate warrior's weapon.",
+    "frame": "challenge",
+    "x": 48,
+    "y": 2
+  },
+  "criteria": {
+    "sword": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:netherite_sword"
+          }
+        ]
+      }
+    }
+  }
+}

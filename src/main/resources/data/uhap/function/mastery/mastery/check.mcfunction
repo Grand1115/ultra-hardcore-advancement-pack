@@ -1,0 +1,1 @@
+execute if score @s awakening_done matches 0 if score @s warrior_mastery matches 1 if score @s miner_mastery matches 1 if score @s farmer_mastery matches 1 if score @s explorer_mastery matches 1 if score @s trader_mastery matches 1 run function uhap:mastery/awakening

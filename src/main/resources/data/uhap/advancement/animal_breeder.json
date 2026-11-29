@@ -1,0 +1,24 @@
+{
+  "parent": "uhap:bread_winner",
+  "display": {
+    "icon": {
+      "id": "minecraft:wheat"
+    },
+    "title": "Animal Breeder",
+    "description": "Breed a cow.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 3,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/animal_breeder"
+  },
+  "criteria": {
+    "breed_cow": {
+      "trigger": "minecraft:bred_animals"
+    }
+  }
+}

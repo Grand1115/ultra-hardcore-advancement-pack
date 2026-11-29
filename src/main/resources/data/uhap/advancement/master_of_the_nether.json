@@ -1,0 +1,69 @@
+{
+  "parent": "uhap:bane_of_the_undead",
+  "display": {
+    "icon": {
+      "id": "minecraft:wither_skeleton_skull"
+    },
+    "title": "Master of the Nether",
+    "description": "Defeat the deadliest creatures of the Nether.",
+    "frame": "challenge",
+    "x": 24,
+    "y": -6
+  },
+  "criteria": {
+    "wither_skeleton": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:wither_skeleton"]
+          }
+        }
+      }
+    },
+    "blaze": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:blaze"]
+          }
+        }
+      }
+    },
+    "ghast": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:ghast"]
+          }
+        }
+      }
+    },
+    "piglin_brute": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:piglin_brute"]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    ["wither_skeleton"],
+    ["blaze"],
+    ["ghast"],
+    ["piglin_brute"]
+  ]
+}

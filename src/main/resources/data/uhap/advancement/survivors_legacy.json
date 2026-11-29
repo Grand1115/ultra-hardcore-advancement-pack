@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:living_legend",
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_helmet"
+    },
+    "title": "Survivor's Legacy",
+    "description": "Leave a legacy behind.",
+    "frame": "challenge",
+    "x": 12,
+    "y": -2
+  },
+  "criteria": {
+    "has_netherite_helmet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:netherite_helmet"
+          }
+        ]
+      }
+    }
+  }
+}

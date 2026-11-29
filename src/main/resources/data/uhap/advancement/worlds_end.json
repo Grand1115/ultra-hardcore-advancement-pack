@@ -1,0 +1,21 @@
+{
+  "parent": "uhap:one_with_the_world",
+  "display": {
+    "icon": {
+      "id": "minecraft:end_portal_frame"
+    },
+    "title": "World's End",
+    "description": "There are no more frontiers left to conquer.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 15,
+    "y": 0
+  },
+  "criteria": {
+    "progression": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

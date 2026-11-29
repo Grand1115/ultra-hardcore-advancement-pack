@@ -1,0 +1,30 @@
+{
+  "parent": "uhap:traveller_5",
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_bricks"
+    },
+    "title": "World Traveller VI",
+    "description": "Discover a Nether Fortress.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 6,
+    "y": 0
+  },
+  "criteria": {
+    "nether_bricks": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:nether_bricks"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

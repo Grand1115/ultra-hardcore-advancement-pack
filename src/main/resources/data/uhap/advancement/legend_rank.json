@@ -1,0 +1,28 @@
+{
+  "parent": "uhap:champion_rank",
+  "display": {
+    "icon": {
+      "id": "minecraft:dragon_head"
+    },
+    "title": "Legend Rank",
+    "description": "Reach 500 mob kills.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 24,
+    "y": -4
+  },
+  "criteria": {
+    "has_dragon_head": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:dragon_head"
+          }
+        ]
+      }
+    }
+  }
+}

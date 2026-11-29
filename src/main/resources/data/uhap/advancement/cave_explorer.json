@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:first_vein",
+  "display": {
+    "icon": {
+      "id": "minecraft:torch"
+    },
+    "title": "Cave Explorer",
+    "description": "Enter a cave.",
+    "frame": "task",
+    "x": 4,
+    "y": -2
+  },
+  "criteria": {
+    "cave": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:torch"
+          }
+        ]
+      }
+    }
+  }
+}

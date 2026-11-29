@@ -1,0 +1,26 @@
+{
+  "parent": "uhap:champion_challenge_3",
+  "display": {
+    "icon": {
+      "id": "minecraft:wither_skeleton_skull"
+    },
+    "title": "Bane of the Undead",
+    "description": "Collect 3 Wither Skeleton Skulls.",
+    "frame": "challenge",
+    "x": 20,
+    "y": -4
+  },
+  "criteria": {
+    "skulls": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:wither_skeleton_skull",
+            "count": 3
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "uhap:village_tycoon",
+  "display": {
+    "icon": {
+      "id": "minecraft:hay_block"
+    },
+    "title": "Agricultural Empire",
+    "description": "Obtain 64 Hay Bales.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 8,
+    "y": -1
+  },
+  "criteria": {
+    "hay_bales": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:hay_block"
+            ],
+            "count": {
+              "min": 64
+            }
+          }
+        ]
+      }
+    }
+  }
+}

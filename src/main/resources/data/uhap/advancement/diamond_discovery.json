@@ -1,0 +1,28 @@
+{
+  "parent": "uhap:lapis_lazuli",
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond"
+    },
+    "title": "Diamond Discovery",
+    "description": "Legends speak of a brilliant blue treasure hidden deep below.",
+    "frame": "task",
+    "x": 14,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/diamond_discovery"
+  },
+  "criteria": {
+    "diamond": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:diamond"
+          }
+        ]
+      }
+    }
+  }
+}

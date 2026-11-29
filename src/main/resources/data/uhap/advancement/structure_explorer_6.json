@@ -1,0 +1,33 @@
+{
+  "parent": "uhap:structure_explorer_5",
+  "display": {
+    "icon": {
+      "id": "minecraft:echo_shard"
+    },
+    "title": "Structure Explorer VI",
+    "description": "Acquire an Echo Shard.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 6,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/structure_explorer_6"
+  },
+  "criteria": {
+    "echo_shard": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:echo_shard"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

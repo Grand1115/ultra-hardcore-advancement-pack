@@ -1,0 +1,50 @@
+{
+  "parent": "uhap:dragon_slayer",
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_star"
+    },
+    "title": "Master Slayer",
+    "description": "Defeat both the Ender Dragon and the Wither.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 28,
+    "y": -8
+  },
+  "criteria": {
+    "dragon_head": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:dragon_head"
+            ]
+          }
+        ]
+      }
+    },
+    "nether_star": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:nether_star"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "dragon_head"
+    ],
+    [
+      "nether_star"
+    ]
+  ]
+}

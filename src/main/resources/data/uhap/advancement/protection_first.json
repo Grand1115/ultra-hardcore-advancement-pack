@@ -1,0 +1,28 @@
+{
+  "parent": "uhap:village_visitor",
+  "display": {
+    "icon": {
+      "id": "minecraft:shield"
+    },
+    "title": "Protection First",
+    "description": "Obtain a Shield.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 2,
+    "y": 1
+  },
+  "criteria": {
+    "shield": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:shield"
+          }
+        ]
+      }
+    }
+  }
+}

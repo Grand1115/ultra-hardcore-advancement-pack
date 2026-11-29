@@ -1,0 +1,21 @@
+{
+  "parent": "uhap:trial_victor",
+  "display": {
+    "icon": {
+      "id": "minecraft:grass_block"
+    },
+    "title": "The Living World",
+    "description": "The world no longer watches. It responds.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true,
+    "x": 6,
+    "y": 0
+  },
+  "criteria": {
+    "living_world": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

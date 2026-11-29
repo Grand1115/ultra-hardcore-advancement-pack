@@ -1,0 +1,24 @@
+{
+  "parent": "uhap:ocean_explorer_9",
+  "display": {
+    "icon": {
+      "id": "minecraft:heart_of_the_sea"
+    },
+    "title": "Master Ocean Explorer",
+    "description": "Complete the Ocean Explorer path.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 10,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/master_ocean_explorer"
+  },
+  "criteria": {
+    "complete_path": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

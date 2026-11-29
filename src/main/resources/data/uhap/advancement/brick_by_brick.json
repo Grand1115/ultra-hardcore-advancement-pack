@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:stone_mason",
+  "display": {
+    "icon": {
+      "id": "minecraft:bricks"
+    },
+    "title": "Brick by Brick",
+    "description": "Obtain bricks.",
+    "frame": "task",
+    "x": 12,
+    "y": 4
+  },
+  "criteria": {
+    "bricks": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:bricks"
+          }
+        ]
+      }
+    }
+  }
+}

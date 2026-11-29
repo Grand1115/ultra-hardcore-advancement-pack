@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:traveller_8",
+  "display": {
+    "icon": {
+      "id": "minecraft:spyglass"
+    },
+    "title": "Grand Expedition",
+    "description": "See the world through new eyes.",
+    "frame": "goal",
+    "x": 18,
+    "y": 2
+  },
+  "criteria": {
+    "spyglass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:spyglass"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:beacon"
+    },
+    "title": "Beacon Of Hope",
+    "description": "Construct a Beacon",
+    "frame": "challenge"
+  },
+  "parent": "uhap:wither_slayer",
+  "criteria": {
+    "beacon": {
+      "trigger": "minecraft:construct_beacon",
+      "conditions": {
+        "level": 1
+      }
+    }
+  }
+}

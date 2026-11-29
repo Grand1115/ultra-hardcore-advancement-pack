@@ -1,0 +1,28 @@
+{
+  "parent": "uhap:gold_rush",
+  "display": {
+    "icon": {
+      "id": "minecraft:redstone"
+    },
+    "title": "Redstone Engineer",
+    "description": "Mysterious crimson dust pulses with hidden power.",
+    "frame": "task",
+    "x": 10,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/redstone_engineer"
+  },
+  "criteria": {
+    "redstone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:redstone"
+          }
+        ]
+      }
+    }
+  }
+}

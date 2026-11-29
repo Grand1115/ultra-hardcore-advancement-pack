@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:buried_treasure",
+  "display": {
+    "icon": {
+      "id": "minecraft:filled_map"
+    },
+    "title": "Treasure Hoarder",
+    "description": "Obtain a buried treasure map.",
+    "frame": "goal",
+    "x": 12,
+    "y": -2
+  },
+  "criteria": {
+    "map": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:filled_map"
+          }
+        ]
+      }
+    }
+  }
+}

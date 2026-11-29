@@ -1,0 +1,30 @@
+{
+  "parent": "uhap:traveller_8",
+  "display": {
+    "icon": {
+      "id": "minecraft:trial_key"
+    },
+    "title": "World Traveller IX",
+    "description": "Enter a Trial Chamber.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 9,
+    "y": 0
+  },
+  "criteria": {
+    "trial_key": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:trial_key"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

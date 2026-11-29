@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:dragon_slayer",
+  "display": {
+    "icon": {
+      "id": "minecraft:dragon_head"
+    },
+    "title": "Against All Odds",
+    "description": "Defeat the Ender Dragon and survive.",
+    "frame": "challenge",
+    "x": 12,
+    "y": 4
+  },
+  "criteria": {
+    "has_dragon_head": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:dragon_head"
+          }
+        ]
+      }
+    }
+  }
+}

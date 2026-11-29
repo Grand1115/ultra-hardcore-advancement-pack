@@ -1,0 +1,21 @@
+{
+  "parent": "uhap:community_champion",
+  "display": {
+    "icon": {
+      "id": "minecraft:golden_helmet"
+    },
+    "title": "Master Contractor",
+    "description": "Become a legendary contractor.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 10,
+    "y": 0
+  },
+  "criteria": {
+    "master_contractor": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

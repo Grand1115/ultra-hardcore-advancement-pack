@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:diamond_discovery",
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_block"
+    },
+    "title": "Diamond Empire",
+    "description": "Obtain a diamond block.",
+    "frame": "goal",
+    "x": 20,
+    "y": 3
+  },
+  "criteria": {
+    "diamond_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:diamond_block"
+          }
+        ]
+      }
+    }
+  }
+}

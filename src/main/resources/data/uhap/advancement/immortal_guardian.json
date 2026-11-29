@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:guardian_slayer",
+  "display": {
+    "icon": {
+      "id": "minecraft:totem_of_undying"
+    },
+    "title": "Immortal Guardian",
+    "description": "Obtain a Totem of Undying.",
+    "frame": "challenge",
+    "x": 24,
+    "y": 4
+  },
+  "criteria": {
+    "totem": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:totem_of_undying"
+          }
+        ]
+      }
+    }
+  }
+}

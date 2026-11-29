@@ -1,0 +1,29 @@
+{
+  "parent": "uhap:monster_hunter",
+  "display": {
+    "icon": {
+      "id": "minecraft:string"
+    },
+    "title": "Spider Hunter",
+    "description": "Kill a Spider.",
+    "frame": "task",
+    "x": 6,
+    "y": 0
+  },
+  "criteria": {
+    "spider": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": [
+              "minecraft:spider"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

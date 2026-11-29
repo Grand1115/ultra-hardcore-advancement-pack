@@ -1,0 +1,31 @@
+{
+  "parent": "uhap:emerald_hunter",
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_ingot"
+    },
+    "title": "Ancient Prospector",
+    "description": "Forge the ancient riches of the Nether into something greater.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 18,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/ancient_prospector"
+  },
+  "criteria": {
+    "has_netherite_ingot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:netherite_ingot"
+          }
+        ]
+      }
+    }
+  }
+}

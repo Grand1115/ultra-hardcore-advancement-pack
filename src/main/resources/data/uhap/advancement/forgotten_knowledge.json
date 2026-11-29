@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:chiseled_bookshelf"
+    },
+    "title": "Forgotten Knowledge",
+    "description": "Discover a Chiseled Bookshelf in an Ancient City",
+    "frame": "goal"
+  },
+  "parent": "uhap:ancient_explorer",
+  "criteria": {
+    "bookshelf": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:chiseled_bookshelf"
+          }
+        ]
+      }
+    }
+  }
+}

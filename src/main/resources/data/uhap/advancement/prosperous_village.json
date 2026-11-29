@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:village_tycoon",
+  "display": {
+    "icon": {
+      "id": "minecraft:emerald_block"
+    },
+    "title": "Prosperous Village",
+    "description": "Obtain an Emerald Block.",
+    "frame": "goal",
+    "x": 18,
+    "y": -2
+  },
+  "criteria": {
+    "emerald_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:emerald_block"
+          }
+        ]
+      }
+    }
+  }
+}

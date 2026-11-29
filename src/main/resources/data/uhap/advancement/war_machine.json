@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:fully_armed",
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_chestplate"
+    },
+    "title": "War Machine",
+    "description": "Become an unstoppable force.",
+    "frame": "challenge",
+    "x": 30,
+    "y": -2
+  },
+  "criteria": {
+    "has_netherite_chestplate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:netherite_chestplate"
+          }
+        ]
+      }
+    }
+  }
+}

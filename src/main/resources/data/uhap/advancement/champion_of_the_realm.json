@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:master_warrior",
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_star"
+    },
+    "title": "Champion of the Realm",
+    "description": "Complete every Warrior advancement.",
+    "frame": "challenge",
+    "x": 32,
+    "y": 0
+  },
+  "criteria": {
+    "has_nether_star": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:nether_star"
+          }
+        ]
+      }
+    }
+  }
+}

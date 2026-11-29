@@ -1,0 +1,27 @@
+{
+  "parent": "uhap:root",
+
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_sword"
+    },
+    "title": "Combat",
+    "description": "Prove your strength.",
+    "frame": "task",
+    "x": 2,
+    "y": 0
+  },
+
+  "criteria": {
+    "diamond_sword": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:diamond_sword"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:deep_delver",
+  "display": {
+    "icon": {
+      "id": "minecraft:bone_block"
+    },
+    "title": "Fossil Hunter",
+    "description": "Discover a fossil underground.",
+    "frame": "goal",
+    "x": 16,
+    "y": -3
+  },
+  "criteria": {
+    "bones": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:bone_block"
+          }
+        ]
+      }
+    }
+  }
+}

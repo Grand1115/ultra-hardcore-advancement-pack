@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:ancient_archaeologist",
+  "display": {
+    "icon": {
+      "id": "minecraft:sniffer_egg"
+    },
+    "title": "Unearth the Past",
+    "description": "Recover a Sniffer Egg from a forgotten age.",
+    "frame": "goal"
+  },
+  "criteria": {
+    "sniffer_egg": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:sniffer_egg"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

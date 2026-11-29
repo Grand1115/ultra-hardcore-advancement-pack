@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:chiseled_stone_bricks"
+    },
+    "title": "Architect's Touch",
+    "description": "Place 100 decorative blocks",
+    "frame": "goal"
+  },
+  "parent": "uhap:builder_5",
+  "criteria": {
+    "stone_bricks": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:chiseled_stone_bricks"
+          }
+        ]
+      }
+    }
+  }
+}

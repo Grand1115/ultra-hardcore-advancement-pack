@@ -1,0 +1,31 @@
+{
+  "parent": "uhap:ocean_explorer_4",
+  "display": {
+    "icon": {
+      "id": "minecraft:nautilus_shell"
+    },
+    "title": "Ocean Explorer V",
+    "description": "Obtain a Nautilus Shell.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 5,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/ocean_explorer_5"
+  },
+  "criteria": {
+    "has_nautilus_shell": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:nautilus_shell"
+          }
+        ]
+      }
+    }
+  }
+}

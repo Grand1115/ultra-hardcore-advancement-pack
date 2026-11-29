@@ -1,0 +1,33 @@
+{
+  "parent": "uhap:structure_explorer_3",
+  "display": {
+    "icon": {
+      "id": "minecraft:heart_of_the_sea"
+    },
+    "title": "Structure Explorer IV",
+    "description": "Acquire a Heart of the Sea.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 4,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/structure_explorer_4"
+  },
+  "criteria": {
+    "heart_of_the_sea": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:heart_of_the_sea"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

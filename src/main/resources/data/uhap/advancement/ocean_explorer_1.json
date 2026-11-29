@@ -1,0 +1,31 @@
+{
+  "parent": "uhap:ocean_explorer",
+  "display": {
+    "icon": {
+      "id": "minecraft:cod"
+    },
+    "title": "Ocean Explorer I",
+    "description": "Obtain a Cod.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 1,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/ocean_explorer_1"
+  },
+  "criteria": {
+    "has_cod": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:cod"
+          }
+        ]
+      }
+    }
+  }
+}

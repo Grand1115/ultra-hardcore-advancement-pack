@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:harvest_master",
+  "display": {
+    "icon": {
+      "id": "minecraft:pumpkin"
+    },
+    "title": "Pumpkin Patch",
+    "description": "Harvest a pumpkin.",
+    "frame": "task",
+    "x": 8,
+    "y": 1
+  },
+  "criteria": {
+    "pumpkin": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:pumpkin"
+          }
+        ]
+      }
+    }
+  }
+}

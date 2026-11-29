@@ -1,0 +1,21 @@
+{
+  "parent": "uhap:village_hero",
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_star"
+    },
+    "title": "Legendary Contractor",
+    "description": "Become the greatest contractor in the world.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 16,
+    "y": 0
+  },
+  "criteria": {
+    "legendary_contractor": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

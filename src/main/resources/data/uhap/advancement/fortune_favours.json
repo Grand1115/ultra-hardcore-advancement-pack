@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:emerald_hunter",
+  "display": {
+    "icon": {
+      "id": "minecraft:emerald_block"
+    },
+    "title": "Fortune Favours",
+    "description": "Obtain an emerald block.",
+    "frame": "goal",
+    "x": 22,
+    "y": 2
+  },
+  "criteria": {
+    "emerald_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:emerald_block"
+          }
+        ]
+      }
+    }
+  }
+}

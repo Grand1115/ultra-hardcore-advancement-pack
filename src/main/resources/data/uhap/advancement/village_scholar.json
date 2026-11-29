@@ -1,0 +1,21 @@
+{
+  "parent": "uhap:local_supplier",
+  "display": {
+    "icon": {
+      "id": "minecraft:bookshelf"
+    },
+    "title": "Village Scholar",
+    "description": "Trade with a Villager.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 4,
+    "y": 0
+  },
+  "criteria": {
+    "trade": {
+      "trigger": "minecraft:villager_trade"
+    }
+  }
+}

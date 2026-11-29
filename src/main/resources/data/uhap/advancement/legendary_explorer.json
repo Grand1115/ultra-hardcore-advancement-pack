@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:master_traveller",
+  "display": {
+    "icon": {
+      "id": "minecraft:recovery_compass"
+    },
+    "title": "Legendary Explorer",
+    "description": "No path remains undiscovered.",
+    "frame": "challenge",
+    "x": 24,
+    "y": 0
+  },
+  "criteria": {
+    "compass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:recovery_compass"
+          }
+        ]
+      }
+    }
+  }
+}

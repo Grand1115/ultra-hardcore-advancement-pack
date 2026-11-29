@@ -1,0 +1,28 @@
+{
+  "parent": "uhap:village_builder",
+  "display": {
+    "icon": {
+      "id": "minecraft:bread"
+    },
+    "title": "Prosperous Community",
+    "description": "Help a village flourish.",
+    "frame": "goal"
+  },
+  "criteria": {
+    "bread": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:bread"
+            ],
+            "count": {
+              "min": 64
+            }
+          }
+        ]
+      }
+    }
+  }
+}

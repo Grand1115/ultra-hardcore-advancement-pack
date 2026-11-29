@@ -1,0 +1,18 @@
+{
+  "parent": "uhap:jack_of_all_trades",
+  "display": {
+    "icon": {
+      "id": "minecraft:lodestone"
+    },
+    "title": "TEST ADVANCEMENT",
+    "description": "No challenge remains beyond your reach.",
+    "frame": "goal",
+    "x": 8,
+    "y": 0
+  },
+  "criteria": {
+    "master_of_many_paths": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

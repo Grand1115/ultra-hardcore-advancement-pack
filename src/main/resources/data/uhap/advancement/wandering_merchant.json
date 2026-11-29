@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:wayfinder",
+  "display": {
+    "icon": {
+      "id": "minecraft:lead"
+    },
+    "title": "Wandering Merchant",
+    "description": "Trade with a Wandering Trader.",
+    "frame": "task",
+    "x": 14,
+    "y": 2
+  },
+  "criteria": {
+    "lead": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:lead"
+          }
+        ]
+      }
+    }
+  }
+}

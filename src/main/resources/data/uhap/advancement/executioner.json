@@ -1,0 +1,34 @@
+{
+  "parent": "uhap:warlord",
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_axe"
+    },
+    "title": "Executioner",
+    "description": "Obtain a Sharpness V weapon.",
+    "frame": "challenge",
+    "x": 40,
+    "y": 4
+  },
+  "criteria": {
+    "weapon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "minecraft:enchantments": [
+                {
+                  "enchantments": "minecraft:sharpness",
+                  "levels": {
+                    "min": 5
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

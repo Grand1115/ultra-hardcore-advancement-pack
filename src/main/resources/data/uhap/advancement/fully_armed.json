@@ -1,0 +1,61 @@
+{
+  "parent": "uhap:weapon_master",
+  "display": {
+    "icon": {
+      "id": "minecraft:armor_stand"
+    },
+    "title": "Fully Armed",
+    "description": "Wear a full set of Netherite Armor.",
+    "frame": "challenge",
+    "x": 28,
+    "y": -2
+  },
+  "criteria": {
+    "has_netherite_helmet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:netherite_helmet"
+          }
+        ]
+      }
+    },
+    "has_netherite_chestplate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:netherite_chestplate"
+          }
+        ]
+      }
+    },
+    "has_netherite_leggings": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:netherite_leggings"
+          }
+        ]
+      }
+    },
+    "has_netherite_boots": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:netherite_boots"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    ["has_netherite_helmet"],
+    ["has_netherite_chestplate"],
+    ["has_netherite_leggings"],
+    ["has_netherite_boots"]
+  ]
+}

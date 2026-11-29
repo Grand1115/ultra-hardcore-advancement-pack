@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:settlement_master",
+  "display": {
+    "icon": {
+      "id": "minecraft:emerald_block"
+    },
+    "title": "Survivor Capital",
+    "description": "Create a thriving settlement with 50 Villagers.",
+    "frame": "challenge",
+    "x": 10,
+    "y": 3
+  },
+  "criteria": {
+    "has_emerald_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:emerald_block"
+          }
+        ]
+      }
+    }
+  }
+}

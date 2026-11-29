@@ -1,0 +1,28 @@
+{
+  "parent": "uhap:copper_collector",
+  "display": {
+    "icon": {
+      "id": "minecraft:raw_iron"
+    },
+    "title": "Rich Vein",
+    "description": "Mine 32 raw iron.",
+    "frame": "task",
+    "x": 8,
+    "y": -2
+  },
+  "criteria": {
+    "iron": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:raw_iron",
+            "count": {
+              "min": 32
+            }
+          }
+        ]
+      }
+    }
+  }
+}

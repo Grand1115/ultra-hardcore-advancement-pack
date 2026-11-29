@@ -1,0 +1,31 @@
+{
+  "parent": "uhap:ocean_explorer_1",
+  "display": {
+    "icon": {
+      "id": "minecraft:salmon"
+    },
+    "title": "Ocean Explorer II",
+    "description": "Obtain a Salmon.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 2,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/ocean_explorer_2"
+  },
+  "criteria": {
+    "has_salmon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:salmon"
+          }
+        ]
+      }
+    }
+  }
+}

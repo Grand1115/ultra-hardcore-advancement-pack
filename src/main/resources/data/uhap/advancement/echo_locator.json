@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:recovery_compass"
+    },
+    "title": "Echo Locator",
+    "description": "Craft a Recovery Compass",
+    "frame": "challenge"
+  },
+  "parent": "uhap:echoes_of_the_past",
+  "criteria": {
+    "recovery_compass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:recovery_compass"
+          }
+        ]
+      }
+    }
+  }
+}

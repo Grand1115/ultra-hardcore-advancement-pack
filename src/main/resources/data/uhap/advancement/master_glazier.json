@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:glass_specialist",
+  "display": {
+    "icon": {
+      "id": "minecraft:tinted_glass"
+    },
+    "title": "Master Glazier",
+    "description": "Craft tinted glass.",
+    "frame": "goal",
+    "x": 16,
+    "y": -4
+  },
+  "criteria": {
+    "glass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:tinted_glass"
+          }
+        ]
+      }
+    }
+  }
+}

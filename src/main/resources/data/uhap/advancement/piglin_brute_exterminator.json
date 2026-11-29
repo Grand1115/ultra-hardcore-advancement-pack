@@ -1,0 +1,43 @@
+{
+  "parent": "uhap:master_of_the_nether",
+  "display": {
+    "icon": {
+      "id": "minecraft:golden_axe"
+    },
+    "title": "Piglin Brute Exterminator",
+    "description": "Defeat 25 Piglin Brutes.",
+    "frame": "challenge",
+    "x": 28,
+    "y": -6
+  },
+  "criteria": {
+    "brute_1": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:piglin_brute"]
+          }
+        }
+      }
+    },
+    "brute_2": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:piglin_brute"]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    ["brute_1"],
+    ["brute_2"]
+  ]
+}

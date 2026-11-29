@@ -1,0 +1,30 @@
+{
+  "parent": "uhap:village_scholar",
+  "display": {
+    "icon": {
+      "id": "minecraft:lodestone"
+    },
+    "title": "Wayfinder",
+    "description": "Obtain a Lodestone.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 4,
+    "y": -1
+  },
+  "criteria": {
+    "lodestone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:lodestone"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

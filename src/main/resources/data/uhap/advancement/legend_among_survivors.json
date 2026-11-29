@@ -1,0 +1,21 @@
+{
+  "parent": "uhap:world_conqueror",
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_star"
+    },
+    "title": "Legend Among Survivors",
+    "description": "Few will ever reach this point.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 10,
+    "y": -1
+  },
+  "criteria": {
+    "progression": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

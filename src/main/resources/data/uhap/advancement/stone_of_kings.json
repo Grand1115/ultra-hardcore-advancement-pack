@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:lodestone"
+    },
+    "title": "Stone of Kings",
+    "description": "Craft a Lodestone",
+    "frame": "challenge"
+  },
+  "parent": "uhap:master_builder",
+  "criteria": {
+    "lodestone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:lodestone"
+          }
+        ]
+      }
+    }
+  }
+}

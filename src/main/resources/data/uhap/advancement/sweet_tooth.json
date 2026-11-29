@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:busy_bee",
+  "display": {
+    "icon": {
+      "id": "minecraft:honey_bottle"
+    },
+    "title": "Sweet Tooth",
+    "description": "Collect a Honey Bottle.",
+    "frame": "task",
+    "x": 14,
+    "y": -2
+  },
+  "criteria": {
+    "honey": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:honey_bottle"
+          }
+        ]
+      }
+    }
+  }
+}

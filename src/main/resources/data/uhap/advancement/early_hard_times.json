@@ -1,0 +1,26 @@
+{
+  "parent": "uhap:survival",
+  "display": {
+    "icon": {
+      "id": "minecraft:rotten_flesh"
+    },
+    "title": "Hard Times",
+    "description": "Eat what you can find to survive.",
+    "frame": "task"
+  },
+  "criteria": {
+    "rotten_flesh": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:rotten_flesh"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
+

@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:dragon_slayer",
+  "display": {
+    "icon": {
+      "id": "minecraft:end_crystal"
+    },
+    "title": "Final Battle",
+    "description": "Destroy all End Crystals during a dragon fight.",
+    "frame": "challenge",
+    "x": 32,
+    "y": 0
+  },
+  "criteria": {
+    "crystal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:end_crystal"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "parent": "uhap:mob_exterminator",
+  "display": {
+    "icon": {
+      "id": "minecraft:white_banner"
+    },
+    "title": "Raid Captain",
+    "description": "Defeat a raid captain.",
+    "frame": "task",
+    "x": 12,
+    "y": 2
+  },
+  "criteria": {
+    "captain": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": [
+              "minecraft:pillager"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

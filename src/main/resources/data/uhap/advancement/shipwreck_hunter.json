@@ -1,0 +1,27 @@
+{
+  "parent": "uhap:treasure_seeker",
+  "display": {
+    "icon": {
+      "id": "minecraft:oak_boat"
+    },
+    "title": "Shipwreck Hunter",
+    "description": "Obtain a Heart of the Sea.",
+    "frame": "task",
+    "x": 6,
+    "y": 2
+  },
+  "criteria": {
+    "heart_of_the_sea": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:heart_of_the_sea"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

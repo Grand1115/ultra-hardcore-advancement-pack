@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:ocean_explorer_4",
+  "display": {
+    "icon": {
+      "id": "minecraft:turtle_helmet"
+    },
+    "title": "Deep Diver",
+    "description": "Prepare for deep ocean exploration.",
+    "frame": "task",
+    "x": 10,
+    "y": 2
+  },
+  "criteria": {
+    "helmet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:turtle_helmet"
+          }
+        ]
+      }
+    }
+  }
+}

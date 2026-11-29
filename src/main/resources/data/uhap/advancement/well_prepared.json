@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:survival",
+  "display": {
+    "icon": {
+      "id": "minecraft:shield"
+    },
+    "title": "Well Prepared",
+    "description": "Prepare yourself for the challenges ahead.",
+    "frame": "task",
+    "x": 0,
+    "y": 0
+  },
+  "criteria": {
+    "shield": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:shield"
+          }
+        ]
+      }
+    }
+  }
+}

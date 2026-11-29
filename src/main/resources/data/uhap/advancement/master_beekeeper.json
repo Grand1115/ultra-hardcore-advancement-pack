@@ -1,0 +1,28 @@
+{
+  "parent": "uhap:busy_bee",
+  "display": {
+    "icon": {
+      "id": "minecraft:honey_bottle"
+    },
+    "title": "Master Beekeeper",
+    "description": "Harvest 1,000 Honey Bottles.",
+    "frame": "challenge"
+  },
+  "criteria": {
+    "honey": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:honey_bottle"
+            ],
+            "count": {
+              "min": 1000
+            }
+          }
+        ]
+      }
+    }
+  }
+}

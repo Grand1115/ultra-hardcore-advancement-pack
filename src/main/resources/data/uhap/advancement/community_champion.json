@@ -1,0 +1,21 @@
+{
+  "parent": "uhap:trusted_contractor",
+  "display": {
+    "icon": {
+      "id": "minecraft:bell"
+    },
+    "title": "Community Champion",
+    "description": "Become known throughout the region for your work.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 8,
+    "y": 0
+  },
+  "criteria": {
+    "community_champion": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

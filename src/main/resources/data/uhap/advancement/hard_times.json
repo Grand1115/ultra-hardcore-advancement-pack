@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:mountain_climber",
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_chestplate"
+    },
+    "title": "Hard Times",
+    "description": "Wear a full set of Iron Armor.",
+    "frame": "goal",
+    "x": 10,
+    "y": 2
+  },
+  "criteria": {
+    "armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:iron_chestplate"
+          }
+        ]
+      }
+    }
+  }
+}

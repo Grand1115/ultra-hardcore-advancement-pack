@@ -1,0 +1,21 @@
+{
+  "parent": "uhap:the_survivor_trial",
+  "display": {
+    "icon": {
+      "id": "minecraft:totem_of_undying"
+    },
+    "title": "Trial Victor",
+    "description": "You survived the darkness. The Trial has acknowledged your strength.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true,
+    "x": 4,
+    "y": 0
+  },
+  "criteria": {
+    "complete_trial": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

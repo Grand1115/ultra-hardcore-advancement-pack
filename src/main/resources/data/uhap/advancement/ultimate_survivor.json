@@ -1,0 +1,18 @@
+{
+  "parent": "uhap:living_legend",
+  "display": {
+    "icon": {
+      "id": "minecraft:dragon_head"
+    },
+    "title": "Ultimate Survivor",
+    "description": "You have completed the ultimate journey.",
+    "frame": "challenge",
+    "x": 14,
+    "y": 0
+  },
+  "criteria": {
+    "progression": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

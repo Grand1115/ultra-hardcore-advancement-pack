@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultra-hardcore-advancement-pack:item/rare_contract_seal"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "parent": "uhap:busy_bee",
+  "display": {
+    "icon": {
+      "id": "minecraft:carrot"
+    },
+    "title": "Rooted in Farming",
+    "description": "Harvest carrots and potatoes.",
+    "frame": "goal",
+    "x": 12,
+    "y": 1
+  },
+  "criteria": {
+    "carrot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:carrot"
+          }
+        ]
+      }
+    },
+    "potato": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:potato"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    ["carrot"],
+    ["potato"]
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "parent": "uhap:world_traveller",
+  "display": {
+    "icon": {
+      "id": "minecraft:compass"
+    },
+    "title": "World Traveller I",
+    "description": "Obtain a Compass.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 1,
+    "y": 0
+  },
+  "criteria": {
+    "compass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:compass"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

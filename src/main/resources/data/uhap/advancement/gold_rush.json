@@ -1,0 +1,28 @@
+{
+  "parent": "uhap:first_vein",
+  "display": {
+    "icon": {
+      "id": "minecraft:raw_gold"
+    },
+    "title": "Gold Rush",
+    "description": "A gleaming treasure awaits those who dig deep enough.",
+    "frame": "task",
+    "x": 8,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/gold_rush"
+  },
+  "criteria": {
+    "gold": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:raw_gold"
+          }
+        ]
+      }
+    }
+  }
+}

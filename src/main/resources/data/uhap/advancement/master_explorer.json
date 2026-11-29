@@ -1,0 +1,31 @@
+{
+  "parent": "uhap:master_structure_explorer",
+  "display": {
+    "icon": {
+      "id": "minecraft:spyglass"
+    },
+    "title": "Master Explorer",
+    "description": "Chart every corner of the world.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 18,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/master_explorer"
+  },
+  "criteria": {
+    "has_mace": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:mace"
+          }
+        ]
+      }
+    }
+  }
+}

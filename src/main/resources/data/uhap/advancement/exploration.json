@@ -1,0 +1,27 @@
+{
+  "parent": "uhap:root",
+
+  "display": {
+    "icon": {
+      "id": "minecraft:compass"
+    },
+    "title": "Exploration",
+    "description": "Explore the world.",
+    "frame": "task",
+    "x": -2,
+    "y": 0
+  },
+
+  "criteria": {
+    "compass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:compass"
+          }
+        ]
+      }
+    }
+  }
+}

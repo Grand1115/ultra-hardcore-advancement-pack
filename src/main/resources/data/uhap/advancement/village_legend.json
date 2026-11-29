@@ -1,0 +1,30 @@
+{
+  "parent": "uhap:master_trader",
+  "display": {
+    "icon": {
+      "id": "minecraft:bell"
+    },
+    "title": "Village Legend",
+    "description": "Every villager knows your name.",
+    "frame": "challenge",
+    "x": 28,
+    "y": 0
+  },
+  "criteria": {
+    "emeralds": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:emerald"
+            ],
+            "count": {
+              "min": 256
+            }
+          }
+        ]
+      }
+    }
+  }
+}

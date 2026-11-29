@@ -1,0 +1,28 @@
+{
+  "parent": "uhap:a_new_journey_begins",
+  "display": {
+    "icon": {
+      "id": "minecraft:emerald"
+    },
+    "title": "Master of All Trades",
+    "description": "Master every profession of survival.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 6,
+    "y": -1
+  },
+  "criteria": {
+    "has_emerald_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:emerald_block"
+          }
+        ]
+      }
+    }
+  }
+}

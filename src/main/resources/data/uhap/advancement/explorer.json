@@ -1,0 +1,30 @@
+{
+  "parent": "uhap:exploration",
+
+  "display": {
+    "icon": {
+      "id": "minecraft:spyglass"
+    },
+    "title": "Explorer",
+    "description": "Begin exploring the world.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 0,
+    "y": 1
+  },
+
+  "criteria": {
+    "explore": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:spyglass"
+          }
+        ]
+      }
+    }
+  }
+}

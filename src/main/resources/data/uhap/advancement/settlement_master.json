@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:village_builder",
+  "display": {
+    "icon": {
+      "id": "minecraft:bell"
+    },
+    "title": "Settlement Master",
+    "description": "Create a settlement with 30 villagers.",
+    "frame": "goal",
+    "x": 8,
+    "y": 3
+  },
+  "criteria": {
+    "has_bell": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:bell"
+          }
+        ]
+      }
+    }
+  }
+}

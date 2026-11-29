@@ -1,0 +1,28 @@
+{
+  "parent": "uhap:diamond_discovery",
+  "display": {
+    "icon": {
+      "id": "minecraft:emerald"
+    },
+    "title": "Emerald Hunter",
+    "description": "High among the mountains lies a treasure coveted by villagers.",
+    "frame": "goal",
+    "x": 16,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/emerald_hunter"
+  },
+  "criteria": {
+    "emerald": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:emerald"
+          }
+        ]
+      }
+    }
+  }
+}

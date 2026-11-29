@@ -1,0 +1,30 @@
+{
+  "parent": "uhap:ocean_explorer_8",
+  "display": {
+    "icon": {
+      "id": "minecraft:conduit"
+    },
+    "title": "Ocean Explorer IX",
+    "description": "Obtain a Conduit.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 9,
+    "y": 0
+  },
+  "criteria": {
+    "conduit": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:conduit"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

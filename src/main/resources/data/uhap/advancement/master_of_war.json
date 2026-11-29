@@ -1,0 +1,43 @@
+{
+  "parent": "uhap:warlord",
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_star"
+    },
+    "title": "Master of War",
+    "description": "Defeat every major boss.",
+    "frame": "challenge",
+    "x": 40,
+    "y": 2
+  },
+  "criteria": {
+    "nether_star": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:nether_star"
+          }
+        ]
+      }
+    },
+    "dragon_head": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:dragon_head"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "nether_star"
+    ],
+    [
+      "dragon_head"
+    ]
+  ]
+}

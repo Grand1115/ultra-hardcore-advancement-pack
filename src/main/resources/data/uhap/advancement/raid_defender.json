@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:mob_exterminator",
+  "display": {
+    "icon": {
+      "id": "minecraft:white_banner"
+    },
+    "title": "Raid Defender",
+    "description": "Successfully complete a raid.",
+    "frame": "goal",
+    "x": 20,
+    "y": -6
+  },
+  "criteria": {
+    "has_ominous_banner": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:white_banner"
+          }
+        ]
+      }
+    }
+  }
+}

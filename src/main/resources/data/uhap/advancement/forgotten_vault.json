@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:vault"
+    },
+    "title": "Forgotten Vault",
+    "description": "Unlock a Vault in a Trial Chamber",
+    "frame": "goal"
+  },
+  "parent": "uhap:trial_champion",
+  "criteria": {
+    "vault": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:ominous_trial_key"
+          }
+        ]
+      }
+    }
+  }
+}

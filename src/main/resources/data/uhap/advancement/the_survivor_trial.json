@@ -1,0 +1,21 @@
+{
+  "parent": "uhap:champion_survivor",
+  "display": {
+    "icon": {
+      "id": "minecraft:lightning_rod"
+    },
+    "title": "The Survivor Trial",
+    "description": "Dark clouds gather. Something is watching.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true,
+    "x": 2,
+    "y": 0
+  },
+  "criteria": {
+    "trial_begins": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

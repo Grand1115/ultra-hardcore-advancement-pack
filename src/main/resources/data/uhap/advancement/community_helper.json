@@ -1,0 +1,27 @@
+{
+  "parent": "uhap:market_trader",
+  "display": {
+    "icon": {
+      "id": "minecraft:emerald_block"
+    },
+    "title": "Community Helper",
+    "description": "Earn enough wealth to craft an Emerald Block.",
+    "frame": "goal",
+    "x": 4,
+    "y": 2
+  },
+  "criteria": {
+    "emerald_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:emerald_block"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:farming",
+  "display": {
+    "icon": {
+      "id": "minecraft:sweet_berries"
+    },
+    "title": "Berry Picker",
+    "description": "Collect Sweet Berries.",
+    "frame": "task",
+    "x": 2,
+    "y": -2
+  },
+  "criteria": {
+    "berries": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:sweet_berries"
+          }
+        ]
+      }
+    }
+  }
+}

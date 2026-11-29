@@ -1,0 +1,30 @@
+{
+  "parent": "uhap:deep_delver",
+  "display": {
+    "icon": {
+      "id": "minecraft:deepslate"
+    },
+    "title": "Deep Slate Delver",
+    "description": "Mine deep beneath the surface.",
+    "frame": "task",
+    "x": 8,
+    "y": 3
+  },
+  "criteria": {
+    "deepslate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:deepslate"
+            ],
+            "count": {
+              "min": 256
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:battle_hardened",
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_sword"
+    },
+    "title": "Elite Hunter",
+    "description": "Prove yourself as an elite monster hunter.",
+    "frame": "goal",
+    "x": 6,
+    "y": 0
+  },
+  "criteria": {
+    "has_diamond_sword": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:diamond_sword"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "parent": "uhap:skeleton_slayer",
+  "display": {
+    "icon": {
+      "id": "minecraft:crossbow"
+    },
+    "title": "Master Marksman",
+    "description": "Obtain a Crossbow.",
+    "frame": "task",
+    "x": 24,
+    "y": 2
+  },
+  "criteria": {
+    "crossbow": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:crossbow"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:into_the_nether",
+  "display": {
+    "icon": {
+      "id": "minecraft:respawn_anchor"
+    },
+    "title": "Home Away From Home",
+    "description": "Craft a Respawn Anchor.",
+    "frame": "goal",
+    "x": 10,
+    "y": -2
+  },
+  "criteria": {
+    "anchor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:respawn_anchor"
+          }
+        ]
+      }
+    }
+  }
+}

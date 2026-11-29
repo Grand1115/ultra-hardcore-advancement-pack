@@ -1,0 +1,28 @@
+{
+  "parent": "uhap:master_of_all_trades",
+  "display": {
+    "icon": {
+      "id": "minecraft:filled_map"
+    },
+    "title": "World Conqueror",
+    "description": "Leave no corner of the world unexplored.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 8,
+    "y": -1
+  },
+  "criteria": {
+    "has_filled_map": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:filled_map"
+          }
+        ]
+      }
+    }
+  }
+}

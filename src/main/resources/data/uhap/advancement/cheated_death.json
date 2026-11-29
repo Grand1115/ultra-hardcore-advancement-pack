@@ -1,0 +1,22 @@
+{
+  "parent": "uhap:nether_survivor",
+  "display": {
+    "icon": {
+      "id": "minecraft:totem_of_undying"
+    },
+    "title": "Cheated Death",
+    "description": "Use a Totem of Undying.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 20,
+    "y": 4
+  },
+  "criteria": {
+    "use_totem": {
+      "trigger": "minecraft:used_totem"
+    }
+  }
+}
+

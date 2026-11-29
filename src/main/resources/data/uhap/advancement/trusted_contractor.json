@@ -1,0 +1,21 @@
+{
+  "parent": "uhap:village_errands",
+  "display": {
+    "icon": {
+      "id": "minecraft:emerald"
+    },
+    "title": "Trusted Contractor",
+    "description": "Complete many contracts for local communities.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 6,
+    "y": 0
+  },
+  "criteria": {
+    "trusted_contractor": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

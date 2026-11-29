@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:world_traveller",
+  "display": {
+    "icon": {
+      "id": "minecraft:goat_horn"
+    },
+    "title": "Skybound",
+    "description": "Obtain a Goat Horn.",
+    "frame": "goal"
+  },
+  "criteria": {
+    "goat_horn": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:goat_horn"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

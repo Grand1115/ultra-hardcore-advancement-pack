@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:master_structure_explorer",
+  "display": {
+    "icon": {
+      "id": "minecraft:echo_shard"
+    },
+    "title": "Ancient Explorer",
+    "description": "Discover the secrets of the Deep Dark.",
+    "frame": "challenge",
+    "x": 10,
+    "y": -2
+  },
+  "criteria": {
+    "echo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:echo_shard"
+          }
+        ]
+      }
+    }
+  }
+}

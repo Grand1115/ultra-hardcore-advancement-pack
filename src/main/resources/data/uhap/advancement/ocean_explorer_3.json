@@ -1,0 +1,31 @@
+{
+  "parent": "uhap:ocean_explorer_2",
+  "display": {
+    "icon": {
+      "id": "minecraft:tropical_fish"
+    },
+    "title": "Ocean Explorer III",
+    "description": "Obtain a Tropical Fish.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 3,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/ocean_explorer_3"
+  },
+  "criteria": {
+    "has_tropical_fish": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:tropical_fish"
+          }
+        ]
+      }
+    }
+  }
+}

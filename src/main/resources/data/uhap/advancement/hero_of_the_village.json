@@ -1,0 +1,23 @@
+{
+  "parent": "uhap:raid_captain",
+  "display": {
+    "icon": {
+      "id": "minecraft:emerald"
+    },
+    "title": "Hero of the Village",
+    "description": "Earn the Hero of the Village effect.",
+    "frame": "challenge",
+    "x": 26,
+    "y": 4
+  },
+  "criteria": {
+    "hero": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "minecraft:hero_of_the_village": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:animal_breeder",
+  "display": {
+    "icon": {
+      "id": "minecraft:wheat"
+    },
+    "title": "Livestock Keeper",
+    "description": "Raise a thriving farm.",
+    "frame": "goal",
+    "x": 8,
+    "y": 3
+  },
+  "criteria": {
+    "hay": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:hay_block"
+          }
+        ]
+      }
+    }
+  }
+}

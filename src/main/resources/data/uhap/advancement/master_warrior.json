@@ -1,0 +1,49 @@
+{
+  "parent": "uhap:master_slayer",
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_sword"
+    },
+    "title": "Master Warrior",
+    "description": "Complete the Warrior Path.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 3,
+    "y": -5
+  },
+  "rewards": {
+    "function": "uhap:rewards/master_warrior"
+  },
+  "criteria": {
+    "netherite_sword": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:netherite_sword"
+            ]
+          }
+        ]
+      }
+    },
+    "netherite_chestplate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:netherite_chestplate"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    ["netherite_sword"],
+    ["netherite_chestplate"]
+  ]
+  }

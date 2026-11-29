@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:gem_collector",
+  "display": {
+    "icon": {
+      "id": "minecraft:amethyst_cluster"
+    },
+    "title": "Crystal Caverns",
+    "description": "Discover an amethyst geode.",
+    "frame": "task",
+    "x": 20,
+    "y": -3
+  },
+  "criteria": {
+    "cluster": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:amethyst_cluster"
+          }
+        ]
+      }
+    }
+  }
+}

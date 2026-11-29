@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:lapis_lazuli",
+  "display": {
+    "icon": {
+      "id": "minecraft:amethyst_shard"
+    },
+    "title": "Gem Collector",
+    "description": "Collect an amethyst shard.",
+    "frame": "task",
+    "x": 18,
+    "y": -2
+  },
+  "criteria": {
+    "amethyst": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:amethyst_shard"
+          }
+        ]
+      }
+    }
+  }
+}

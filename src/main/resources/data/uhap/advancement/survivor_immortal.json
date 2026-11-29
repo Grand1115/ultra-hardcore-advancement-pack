@@ -1,0 +1,28 @@
+{
+  "parent": "uhap:worlds_end",
+  "display": {
+    "icon": {
+      "id": "minecraft:totem_of_undying"
+    },
+    "title": "Survivor Immortal",
+    "description": "Your name will never be forgotten.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 17,
+    "y": 0
+  },
+  "criteria": {
+    "has_totem": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:totem_of_undying"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:guardian_slayer",
+  "display": {
+    "icon": {
+      "id": "minecraft:goat_horn"
+    },
+    "title": "War Drummer",
+    "description": "Obtain a Goat Horn.",
+    "frame": "goal",
+    "x": 22,
+    "y": 4
+  },
+  "criteria": {
+    "horn": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:goat_horn"
+          }
+        ]
+      }
+    }
+  }
+}

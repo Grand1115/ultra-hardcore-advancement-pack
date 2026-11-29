@@ -1,0 +1,21 @@
+{
+  "parent": "uhap:ultimate_survivor_root",
+  "display": {
+    "icon": {
+      "id": "minecraft:beacon"
+    },
+    "title": "The Survivor Awakens",
+    "description": "Master every path and begin the ultimate journey.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 2,
+    "y": 0
+  },
+  "criteria": {
+    "progression": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

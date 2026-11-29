@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:guardian_slayer",
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_axe"
+    },
+    "title": "Berserker",
+    "description": "Obtain a Netherite Axe.",
+    "frame": "challenge",
+    "x": 22,
+    "y": 2
+  },
+  "criteria": {
+    "axe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:netherite_axe"
+          }
+        ]
+      }
+    }
+  }
+}

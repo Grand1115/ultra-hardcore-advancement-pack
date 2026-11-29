@@ -1,0 +1,31 @@
+{
+  "parent": "uhap:builder_6",
+  "display": {
+    "icon": {
+      "id": "minecraft:polished_blackstone_bricks"
+    },
+    "title": "Builder VII",
+    "description": "Obtain Polished Blackstone Bricks.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 7,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/builder_7"
+  },
+  "criteria": {
+    "has_blackstone_bricks": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:polished_blackstone_bricks"
+          }
+        ]
+      }
+    }
+  }
+}

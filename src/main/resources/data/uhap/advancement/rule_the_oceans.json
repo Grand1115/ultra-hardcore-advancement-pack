@@ -1,0 +1,16 @@
+{
+  "parent": "uhap:master_of_the_seas",
+  "display": {
+    "icon": {
+      "id": "minecraft:heart_of_the_sea"
+    },
+    "title": "Rule the Oceans",
+    "description": "Discover every major ocean structure.",
+    "frame": "challenge"
+  },
+  "criteria": {
+    "complete_ocean_path": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

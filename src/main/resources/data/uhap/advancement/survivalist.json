@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:mastery",
+  "display": {
+    "icon": {
+      "id": "minecraft:cooked_beef"
+    },
+    "title": "Survivalist",
+    "description": "Master the basics of survival.",
+    "frame": "goal",
+    "x": 12,
+    "y": 0
+  },
+  "criteria": {
+    "food": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:cooked_beef"
+          }
+        ]
+      }
+    }
+  }
+}

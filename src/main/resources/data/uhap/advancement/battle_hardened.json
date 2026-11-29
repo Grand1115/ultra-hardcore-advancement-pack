@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:champion_challenge_3",
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_chestplate"
+    },
+    "title": "Battle Hardened",
+    "description": "Wear full Netherite armor.",
+    "frame": "goal",
+    "x": 24,
+    "y": -2
+  },
+  "criteria": {
+    "armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:netherite_chestplate"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:ancient_prospector",
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_scrap"
+    },
+    "title": "Ancient Wealth",
+    "description": "Obtain Netherite Scrap.",
+    "frame": "challenge",
+    "x": 24,
+    "y": 2
+  },
+  "criteria": {
+    "scrap": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:netherite_scrap"
+          }
+        ]
+      }
+    }
+  }
+}

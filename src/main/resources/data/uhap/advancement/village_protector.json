@@ -1,0 +1,21 @@
+{
+  "parent": "uhap:village_visitor",
+  "display": {
+    "icon": {
+      "id": "minecraft:shield"
+    },
+    "title": "Village Protector",
+    "description": "Successfully defend a village from a raid.",
+    "frame": "goal"
+  },
+  "criteria": {
+    "hero": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "minecraft:hero_of_the_village": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "parent": "uhap:structure_explorer_8",
+  "display": {
+    "icon": {
+      "id": "minecraft:mace"
+    },
+    "title": "Master Structure Explorer",
+    "description": "Complete the Structure Explorer path.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 10,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/master_structure_explorer"
+  },
+  "criteria": {
+    "has_mace": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:mace"
+          }
+        ]
+      }
+    }
+  }
+}

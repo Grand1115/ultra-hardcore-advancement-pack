@@ -1,0 +1,21 @@
+{
+  "parent": "uhap:contract_rookie",
+  "display": {
+    "icon": {
+      "id": "minecraft:wheat"
+    },
+    "title": "Village Errands",
+    "description": "Complete several simple contracts.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 4,
+    "y": 0
+  },
+  "criteria": {
+    "village_errands": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

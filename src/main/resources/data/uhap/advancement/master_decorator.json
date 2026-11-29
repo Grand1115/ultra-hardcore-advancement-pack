@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:builder_6",
+  "display": {
+    "icon": {
+      "id": "minecraft:painting"
+    },
+    "title": "Master Decorator",
+    "description": "Place decorative blocks in your build.",
+    "frame": "goal",
+    "x": 14,
+    "y": 2
+  },
+  "criteria": {
+    "painting": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:painting"
+          }
+        ]
+      }
+    }
+  }
+}

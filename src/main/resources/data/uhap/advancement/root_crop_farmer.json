@@ -1,0 +1,39 @@
+{
+  "parent": "uhap:green_thumb",
+  "display": {
+    "icon": {
+      "id": "minecraft:carrot"
+    },
+    "title": "Root Crop Farmer",
+    "description": "Harvest carrots and potatoes.",
+    "frame": "task",
+    "x": 6,
+    "y": -2
+  },
+  "criteria": {
+    "carrot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:carrot"
+          }
+        ]
+      }
+    },
+    "potato": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:potato"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    ["carrot"],
+    ["potato"]
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "parent": "uhap:village_protector",
+  "display": {
+    "icon": {
+      "id": "minecraft:bell"
+    },
+    "title": "Community Leader",
+    "description": "Earn the respect of an entire village.",
+    "frame": "goal"
+  },
+  "criteria": {
+    "hero": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "minecraft:hero_of_the_village": {}
+        }
+      }
+    }
+  }
+}

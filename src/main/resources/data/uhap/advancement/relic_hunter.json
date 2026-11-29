@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:sniffer_egg"
+    },
+    "title": "Relic Hunter",
+    "description": "Recover a Sniffer Egg",
+    "frame": "challenge"
+  },
+  "parent": "uhap:ancient_archaeologist",
+  "criteria": {
+    "sniffer_egg": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:sniffer_egg"
+          }
+        ]
+      }
+    }
+  }
+}

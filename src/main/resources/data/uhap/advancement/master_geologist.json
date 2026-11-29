@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:master_excavator",
+  "display": {
+    "icon": {
+      "id": "minecraft:lodestone"
+    },
+    "title": "Master Geologist",
+    "description": "You know every layer of the earth.",
+    "frame": "challenge",
+    "x": 28,
+    "y": 0
+  },
+  "criteria": {
+    "has_lodestone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:lodestone"
+          }
+        ]
+      }
+    }
+  }
+}

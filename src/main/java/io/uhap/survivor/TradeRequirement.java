@@ -1,0 +1,20 @@
+package io.uhap.survivor;
+
+public enum TradeRequirement
+{
+    NONE,
+
+    VILLAGE_SCHOLAR,
+    VILLAGE_NETWORK,
+    LOCAL_SUPPLIER,
+    VILLAGE_TYCOON,
+    VILLAGE_SUPPLIER,
+
+    WAYFARER,
+    ENDLESS_HORIZON,
+
+    MINER_MASTER,
+    WARRIOR_MASTER,
+
+    THE_SURVIVOR_AWAKENS
+}

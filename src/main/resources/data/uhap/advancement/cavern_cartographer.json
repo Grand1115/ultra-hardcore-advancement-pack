@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:filled_map"
+    },
+    "title": "Cavern Cartographer",
+    "description": "Reach Y -50 and return safely",
+    "frame": "goal"
+  },
+  "parent": "uhap:deep_delver",
+  "criteria": {
+    "filled_map": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:filled_map"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

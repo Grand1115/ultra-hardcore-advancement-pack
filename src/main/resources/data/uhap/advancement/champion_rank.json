@@ -1,0 +1,31 @@
+{
+  "parent": "uhap:champion_challenge_3",
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_star"
+    },
+    "title": "Champion Rank",
+    "description": "Reach 200 mob kills.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 20,
+    "y": -4
+  },
+  "criteria": {
+    "has_nether_star": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:nether_star"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "uhap:rewards/champion_rank"
+  }
+}

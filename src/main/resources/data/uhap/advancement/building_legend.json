@@ -1,0 +1,23 @@
+{
+  "parent": "uhap:master_builder",
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_block"
+    },
+    "title": "Building Legend",
+    "description": "Place 10,000 building blocks.",
+    "frame": "goal"
+  },
+  "criteria": {
+    "has_diamond_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:diamond_block"
+          }
+        ]
+      }
+    }
+  }
+}

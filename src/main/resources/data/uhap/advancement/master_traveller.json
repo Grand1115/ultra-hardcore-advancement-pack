@@ -1,0 +1,53 @@
+{
+  "parent": "uhap:traveller_9",
+  "display": {
+    "icon": {
+      "id": "minecraft:map"
+    },
+    "title": "Master Traveller",
+    "description": "Complete the World Traveller path.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 10,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/master_traveller"
+  },
+  "criteria": {
+    "elytra": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:elytra"
+            ]
+          }
+        ]
+      }
+    },
+    "netherite_upgrade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:netherite_upgrade_smithing_template"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "elytra"
+    ],
+    [
+      "netherite_upgrade"
+    ]
+  ]
+}

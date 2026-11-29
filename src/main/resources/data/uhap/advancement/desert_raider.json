@@ -1,0 +1,27 @@
+{
+  "parent": "uhap:structure_explorer_2",
+  "display": {
+    "icon": {
+      "id": "minecraft:tnt"
+    },
+    "title": "Desert Raider",
+    "description": "Recover TNT from a Desert Temple.",
+    "frame": "task",
+    "x": 6,
+    "y": -2
+  },
+  "criteria": {
+    "tnt": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:tnt"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

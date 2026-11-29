@@ -1,0 +1,56 @@
+{
+  "parent": "uhap:piglin_brute_exterminator",
+  "display": {
+    "icon": {
+      "id": "minecraft:piglin_head"
+    },
+    "title": "Bane of the Bastion",
+    "description": "Defeat 10 Piglin Brutes.",
+    "frame": "challenge",
+    "x": 32,
+    "y": -8
+  },
+  "criteria": {
+    "brute_1": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:piglin_brute"]
+          }
+        }
+      }
+    },
+    "brute_2": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:piglin_brute"]
+          }
+        }
+      }
+    },
+    "brute_3": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:piglin_brute"]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    ["brute_1"],
+    ["brute_2"],
+    ["brute_3"]
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "parent": "uhap:market_trader",
+  "display": {
+    "icon": {
+      "id": "minecraft:emerald"
+    },
+    "title": "Trusted Trader",
+    "description": "Accumulate 32 Emeralds.",
+    "frame": "task",
+    "x": 8,
+    "y": -2
+  },
+  "criteria": {
+    "emeralds": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:emerald"
+            ],
+            "count": {
+              "min": 32
+            }
+          }
+        ]
+      }
+    }
+  }
+}

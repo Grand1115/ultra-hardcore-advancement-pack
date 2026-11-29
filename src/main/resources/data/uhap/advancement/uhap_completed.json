@@ -1,0 +1,28 @@
+{
+  "parent": "uhap:legacy_of_the_survivor",
+  "display": {
+    "icon": {
+      "id": "minecraft:command_block"
+    },
+    "title": "UHAP Complete",
+    "description": "Complete every UHAP advancement.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 17,
+    "y": 0
+  },
+  "criteria": {
+    "has_command_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:command_block"
+          }
+        ]
+      }
+    }
+  }
+}

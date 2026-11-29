@@ -1,0 +1,21 @@
+{
+  "parent": "uhap:trusted_trader",
+  "display": {
+    "icon": {
+      "id": "minecraft:emerald_block"
+    },
+    "title": "Master Trader",
+    "description": "Complete the Trader path.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 4,
+    "y": 1
+  },
+  "criteria": {
+    "trusted_trader": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

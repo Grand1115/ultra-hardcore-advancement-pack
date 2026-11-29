@@ -1,0 +1,26 @@
+
+{
+  "parent": "uhap:survivalist",
+  "display": {
+    "icon": {
+      "id": "minecraft:shield"
+    },
+    "title": "Hardened Survivor",
+    "description": "Prepare for anything.",
+    "frame": "challenge",
+    "x": 16,
+    "y": 0
+  },
+  "criteria": {
+    "shield": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:shield"
+          }
+        ]
+      }
+    }
+  }
+}

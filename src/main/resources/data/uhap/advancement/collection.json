@@ -1,0 +1,18 @@
+{
+  "parent": "uhap:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:chest"
+    },
+    "title": "Collection",
+    "description": "Gather rare items.",
+    "frame": "task",
+    "x": -2,
+    "y": 2
+  },
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

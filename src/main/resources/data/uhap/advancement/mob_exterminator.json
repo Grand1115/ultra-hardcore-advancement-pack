@@ -1,0 +1,32 @@
+{
+  "parent": "uhap:monster_hunter",
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_sword"
+    },
+    "title": "Mob Exterminator",
+    "description": "Kill a Creeper.",
+    "frame": "goal",
+    "x": 2,
+    "y": 2
+  },
+  "rewards": {
+    "function": "uhap:rewards/mob_exterminator"
+  },
+  "criteria": {
+    "kill_creeper": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": [
+              "minecraft:creeper"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "parent": "uhap:community_champion",
+  "display": {
+    "icon": {
+      "id": "minecraft:emerald"
+    },
+    "title": "Respected Citizen",
+    "description": "Build a reputation through contracts.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 12,
+    "y": 0
+  },
+  "criteria": {
+    "respected_citizen": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

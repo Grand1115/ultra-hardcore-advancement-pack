@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:into_the_nether",
+  "display": {
+    "icon": {
+      "id": "minecraft:netherrack"
+    },
+    "title": "Nether Scout",
+    "description": "Bring back a block from the Nether.",
+    "frame": "task",
+    "x": 8,
+    "y": -2
+  },
+  "criteria": {
+    "netherrack": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:netherrack"
+          }
+        ]
+      }
+    }
+  }
+}

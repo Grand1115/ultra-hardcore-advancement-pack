@@ -1,0 +1,21 @@
+{
+  "parent": "uhap:contract_rookie",
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_sword"
+    },
+    "title": "Warrior Contractor",
+    "description": "Complete a combat contract.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 4,
+    "y": -2
+  },
+  "criteria": {
+    "warrior_contractor": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "uhap:emerald_hunter",
+  "display": {
+    "icon": {
+      "id": "minecraft:emerald_block"
+    },
+    "title": "Emerald Empire",
+    "description": "Collect 10,000 Emeralds.",
+    "frame": "challenge"
+  },
+  "criteria": {
+    "emeralds": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:emerald"
+            ],
+            "count": {
+              "min": 10000
+            }
+          }
+        ]
+      }
+    }
+  }
+}

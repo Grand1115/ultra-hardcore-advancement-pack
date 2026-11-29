@@ -1,0 +1,33 @@
+{
+  "parent": "uhap:structure_explorer_6",
+  "display": {
+    "icon": {
+      "id": "minecraft:totem_of_undying"
+    },
+    "title": "Structure Explorer VII",
+    "description": "Acquire a Totem of Undying.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 7,
+    "y": 0
+  },
+  "rewards": {
+    "function": "uhap:rewards/structure_explorer_7"
+  },
+  "criteria": {
+    "totem": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:totem_of_undying"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

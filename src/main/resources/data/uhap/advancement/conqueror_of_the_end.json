@@ -1,0 +1,56 @@
+{
+  "parent": "uhap:dragon_slayer",
+  "display": {
+    "icon": {
+      "id": "minecraft:end_stone"
+    },
+    "title": "Conqueror of the End",
+    "description": "Defeat the greatest dangers of the End.",
+    "frame": "challenge",
+    "x": 34,
+    "y": 0
+  },
+  "criteria": {
+    "enderman": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:enderman"]
+          }
+        }
+      }
+    },
+    "ender_dragon": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:ender_dragon"]
+          }
+        }
+      }
+    },
+    "shulker": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": ["minecraft:shulker"]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    ["enderman"],
+    ["ender_dragon"],
+    ["shulker"]
+  ]
+}

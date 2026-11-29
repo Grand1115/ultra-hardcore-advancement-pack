@@ -1,0 +1,21 @@
+{
+  "parent": "uhap:contracts",
+  "display": {
+    "icon": {
+      "id": "minecraft:paper"
+    },
+    "title": "Contract Rookie",
+    "description": "Accept your first contract.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 2,
+    "y": 0
+  },
+  "criteria": {
+    "contract_rookie": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

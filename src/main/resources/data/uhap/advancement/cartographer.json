@@ -1,0 +1,27 @@
+{
+  "parent": "uhap:world_traveller",
+  "display": {
+    "icon": {
+      "id": "minecraft:filled_map"
+    },
+    "title": "Cartographer",
+    "description": "Obtain a Cartography Table.",
+    "frame": "task",
+    "x": 4,
+    "y": -2
+  },
+  "criteria": {
+    "cartography_table": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:cartography_table"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

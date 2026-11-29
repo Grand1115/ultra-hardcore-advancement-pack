@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:heart_of_the_sea"
+    },
+    "title": "Deep Sea Salvager",
+    "description": "Recover a Heart of the Sea from buried treasure",
+    "frame": "goal"
+  },
+  "parent": "uhap:ocean_explorer_5",
+  "criteria": {
+    "heart_of_the_sea": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:heart_of_the_sea"
+          }
+        ]
+      }
+    }
+  }
+}

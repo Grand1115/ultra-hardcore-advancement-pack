@@ -1,0 +1,21 @@
+{
+  "parent": "uhap:contract_rookie",
+  "display": {
+    "icon": {
+      "id": "minecraft:map"
+    },
+    "title": "Explorer Contractor",
+    "description": "Complete an exploration contract.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "x": 4,
+    "y": 6
+  },
+  "criteria": {
+    "explorer_contractor": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

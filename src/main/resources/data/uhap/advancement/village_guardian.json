@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:community_helper",
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_golem_spawn_egg"
+    },
+    "title": "Village Guardian",
+    "description": "Protect a village.",
+    "frame": "goal",
+    "x": 12,
+    "y": -2
+  },
+  "criteria": {
+    "golem": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:carved_pumpkin"
+          }
+        ]
+      }
+    }
+  }
+}

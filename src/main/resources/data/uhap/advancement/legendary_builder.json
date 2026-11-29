@@ -1,0 +1,25 @@
+{
+  "parent": "uhap:survivors_legacy",
+  "display": {
+    "icon": {
+      "id": "minecraft:beacon"
+    },
+    "title": "Legendary Builder",
+    "description": "Master the art of construction.",
+    "frame": "challenge",
+    "x": -4,
+    "y": -2
+  },
+  "criteria": {
+    "has_beacon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:beacon"
+          }
+        ]
+      }
+    }
+  }
+}

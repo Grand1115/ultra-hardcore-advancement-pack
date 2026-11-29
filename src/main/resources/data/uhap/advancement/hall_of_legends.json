@@ -1,0 +1,23 @@
+{
+  "parent": "uhap:mega_project",
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_star"
+    },
+    "title": "Hall of Legends",
+    "description": "Complete every Builder advancement.",
+    "frame": "challenge"
+  },
+  "criteria": {
+    "has_nether_star": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:nether_star"
+          }
+        ]
+      }
+    }
+  }
+}
