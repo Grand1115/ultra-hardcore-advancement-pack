@@ -68,7 +68,7 @@ Ultimate Trial System
 Ultimate Survivor Endgame
 Minecraft Version
 
-Fabric 1.21.10
+Fabric 26.3
 
 Future Plans
 Additional Trials
